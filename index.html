@@ -1,390 +1,220 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PROмпты — Огромная база лучших промптов для нейросетей</title>
-    <meta name="description" content="Лучшие промпты для нейросетей из России — повысь эффективность работы с AI. Уникальная коллекция промптов для ChatGPT, Midjourney, Stable Diffusion и других нейросетей.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>НейроСтудия — Буктрейлеры, бизнес-видео, инфографика и автоматизация ComfyUI</title>
+  <meta name="description" content="Создаем продающие ИИ-видеоролики, буктрейлеры, рекламные баннеры и инфографику для Wildberries и Ozon без съемок и дизайнеров. Настройка и автоматизация пайплайнов в ComfyUI под ключ.">
+  <meta name="keywords" content="буктрейлер на заказ, бизнес трейлер ИИ, инфографика для маркетплейсов, рекламные баннеры нейросеть, настройка ComfyUI, автоматизация генерации">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://promptsneuro.github.io/">
+  <link rel="icon" type="image/webp" href="banner.webp">
 
-    <link rel="canonical" href="https://promptsneuro.github.io/" />
-    <meta name="robots" content="index, follow, max-snippet:50, max-image-preview:large">
-    <meta name="keywords" content="купить промпты, промпты для нейросетей, Midjourney промпты, GPT промпты, нейрорисование, AI генерация, готовые промпты, DALL-E, Stable Diffusion, искусственный интеллект">
+  <!-- Open Graph / Соцсети (Telegram, ВК, Pinterest) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="НейроСтудия">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://promptsneuro.github.io/">
+  <meta property="og:title" content="НейроСтудия — Видеоролики, инфографика и автоматизация ComfyUI">
+  <meta property="og:description" content="Продающие буктрейлеры, бизнес-ролики и карточки товаров за 24–48 часов без фотосессий. Настройка ComfyUI под ключ.">
+  <meta property="og:image" content="https://promptsneuro.github.io/banner.webp">
 
-    <meta property="og:title" content="PROмпты — Огромная база лучших промптов для нейросетей">
-    <meta property="og:description" content="Лучшие промпты для нейросетей из России — повысь эффективность работы с AI. Уникальная коллекция промптов для ChatGPT, Midjourney, Stable Diffusion и других нейросетей.">
-    <meta property="og:image" content="https://promptsneuro.github.io/banner.webp">
-    <meta property="og:url" content="https://promptsneuro.github.io/">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="PROмпты — Огромная база лучших промптов для нейросетей">
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="НейроСтудия — Видеоролики, инфографика и автоматизация ComfyUI">
+  <meta name="twitter:description" content="Продающие буктрейлеры, бизнес-ролики и карточки товаров за 24–48 часов без фотосессий. Настройка ComfyUI под ключ.">
+  <meta name="twitter:image" content="https://promptsneuro.github.io/banner.webp">
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PROмпты — Огромная база лучших промптов для нейросетей">
-    <meta name="twitter:description" content="Лучшие промпты для нейросетей из России — повысь эффективность работы с AI. Уникальная коллекция промптов для ChatGPT, Midjourney, Stable Diffusion и других нейросетей.">
-    <meta name="twitter:image" content="https://promptsneuro.github.io/banner.webp">
-    <meta name="twitter:image:alt" content="PROмпты логотип">
+  <!-- Микроразметка Schema.org для поисковиков -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "НейроСтудия",
+    "url": "https://promptsneuro.github.io/",
+    "logo": "https://promptsneuro.github.io/banner.webp",
+    "image": "https://promptsneuro.github.io/banner.webp",
+    "description": "Создание ИИ-видеороликов, буктрейлеров, рекламной инфографики для маркетплейсов и настройка автоматизации ComfyUI.",
+    "email": "milt400hundr@gmail.com",
+    "sameAs": [
+      "https://t.me/promptsneuro",
+      "https://vk.ru/promptsneuro",
+      "https://pin.it/1PUCZlsmN"
+    ],
+    "priceRange": "2500 - 15000 RUB"
+  }
+  </script>
 
-    <meta property="vk:image" content="https://promptsneuro.github.io/banner.webp">
-
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
-    <link rel="shortcut icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="shortcut icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-    <!-- Для Apple устройств -->
-    <link rel="shortcut apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "PROмпты — Огромная база лучших промптов для нейросетей",
-        "description": "Лучшие промпты для нейросетей из России — повысь эффективность работы с AI. Уникальная коллекция промптов для ChatGPT, Midjourney, Stable Diffusion и других нейросетей.",
-        "image": "https://promptsneuro.github.io/banner.webp",
-        "offers": {
-            "@type": "Offer",
-            "price": "300",
-            "priceCurrency": "RUB",
-            "availability": "https://schema.org/InStock",
-            "seller": {
-                "@type": "Organization",
-                "name": "ПРОмпты"
-            }
-        },
-        "brand": {
-            "@type": "Brand",
-            "name": "ПРОмпты"
-        },
-        "author": {
-            "@type": "Person",
-            "name": "intensetron"
-        }
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "ПРОмпты",
-        "url": "https://promptsneuro.github.io/"
-    }
-    </script>
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Навигация -->
-    <header>
-        <div class="container nav-container">
-            <a href="#" class="logo"><img src="banner.webp" alt="PROмпты логотип" loading="lazy"></a>
-            <button class="mobile-menu-btn">☰</button>
-            <ul class="nav-menu">
-                <li><a href="about.html">Инфо</a></li>
-                <li><a href="faq.html">Вопросы</a></li>
-                <li><a href="https://t.me/PromptsNeuro" target="_blank" class="btn btn-primary" style="padding: 8px 20px;"><i class="fas fa-paper-plane"></i>Вся База Промптов</a></li>
+
+<header>
+  <div class="container nav-wrap">
+    <a href="index.html" class="logo" aria-label="НейроСтудия — На главную">
+      <img src="banner.webp" alt="Логотип НейроСтудия" width="40" height="40">
+      <div>Нейро<span>Студия</span></div>
+    </a>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html" class="active">Услуги</a></li>
+        <li><a href="about.html">О студии</a></li>
+        <li><a href="faq.html">Частые вопросы</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="badge">Продакшн нового поколения без съемок и студий</div>
+      <h1>Видеоролики, рекламная инфографика и автоматизация ИИ для бизнеса</h1>
+      <p>Создаем цепляющие буктрейлеры, бизнес-ролики и карточки товаров за 24–48 часов. Помогаем командам внедрять и автоматизировать генерацию в ComfyUI.</p>
+      <div>
+        <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn">
+          <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
+          <span>Обсудить задачу в Telegram</span>
+        </a>
+        <a href="https://t.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <i class="ph-bold ph-play-circle" aria-hidden="true"></i>
+          <span>Смотреть работы в канале</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">Три направления, которые экономят ваш бюджет</h2>
+      <p class="section-sub">Никаких шаблонных картинок из интернета — работаем строго под ваш продукт, книгу или рабочие процессы.</p>
+
+      <div class="grid-3">
+        <article class="card">
+          <div>
+            <h3>Буктрейлеры и бизнес-ролики</h3>
+            <p>Динамичные вертикальные и горизонтальные видео с едиными персонажами, озвучкой и монтажом для продвижения книг, услуг и брендов.</p>
+            <ul>
+              <li>Сценарий и раскадровка под вашу идею</li>
+              <li>Единый стиль героев и сцен без искажений</li>
+              <li>Готовый ролик от 15 до 45 секунд за 2–4 дня</li>
             </ul>
-        </div>
-    </header>
-    <main id="main-content">
+          </div>
+          <div>
+            <div class="price-tag">от 3 500 ₽ <span>/ ролик</span></div>
+            <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn btn-full">Заказать ролик</a>
+          </div>
+        </article>
 
-        <!-- Главная секция -->
-        <section class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h1>Раскрой потенциал нейросетей с помощью идеальных промптов</h1>
-                    <p>Уникальная коллекция тщательно проработанных промптов для <strong>ChatGPT, Midjourney, Stable Diffusion, FLUX</strong> и других <strong>AI</strong>-инструментов. Создавайте контент быстрее и качественнее</p>
-                    <div class="cta-buttons">
-                        <a href="#offers-section" class="btn btn-primary">Просмотреть коллекцию</a>
-                        <a href="about.html" class="btn btn-secondary">Узнать больше</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <article class="card">
+          <div>
+            <h3>Инфографика и рекламные баннеры</h3>
+            <p>Встраиваем ваш реальный товар в студийные сцены без аренды фотостудии. Делаем продающие карточки для Wildberries, Ozon и таргетированной рекламы.</p>
+            <ul>
+              <li>Фотореалистичная подача вашего товара</li>
+              <li>Продающая инфографика и акценты на выгодах</li>
+              <li>Пакет баннеров или карточек за 24 часа</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-tag">от 2 500 ₽ <span>/ пакет</span></div>
+            <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn btn-full">Заказать дизайн</a>
+          </div>
+        </article>
 
-        <!-- Популярные промпты -->
-        <section class="prompts-section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Популярные промпты</h2>
-                    <p>Лучшие промпты из личной базы</p>
-                </div>
-                <div class="prompts-grid">
-                    <!-- Карточка 1 -->
-                    <div class="prompt-card" data-modal="modal1">
-                        <div class="card-image">
-                            <img src="img/img (1).webp" alt="Промпт киберпанк аниме девушка" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <p class="post-date">25 сентября 2025 г.</p>
-                            <h3>Неоновый магнит для клиентов</h3>
-                            <p>Взрывной баннер в стиле киберпанк-аниме, который говорит о бренде: «Мы смотрим в будущее». Для IT-стартапов, гаджет-бутиков, современных баров.</p>
-                            <a id="tg-link" href="https://t.me/PromptsNeuro/24" target="_blank" class="btn btn-primary" style="width: 100%; text-align: center; margin-bottom: 25px;max-width:300px;">Получить промпт</a>
-                        </div>
-                    </div>
+        <article class="card">
+          <div>
+            <h3>Настройка и автоматизация ComfyUI</h3>
+            <p>Собираем стабильные рабочие схемы (workflow) в ComfyUI для дизайнеров, селлеров и студий, чтобы вы могли генерировать контент в один клик.</p>
+            <ul>
+              <li>Сборка пайплайнов под ваши задачи (фото, видео, inpaint)</li>
+              <li>Оптимизация под вашу видеокарту или облачный сервер</li>
+              <li>Пакетная обработка и обучение вашей команды</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-tag">от 5 000 ₽ <span>/ проект</span></div>
+            <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn btn-full">Обсудить настройку</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-                    <!-- Карточка 2 -->
-                    <div class="prompt-card" data-modal="modal2">
-                        <div class="card-image">
-                            <img src="img/img (2).webp" alt="Промпт мистический шаблон для сторис таро" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <p class="post-date">25 сентября 2025 г.</p>
-                            <h3>Мистический шаблон для сторис</h3>
-                            <p>Мистический стол с книгой и со всеми необходимыми предметами на тему таро и гаданий.</p>
-                            <a id="tg-link" href="https://t.me/PromptsNeuro/32" target="_blank" class="btn btn-primary" style="width: 100%; text-align: center; margin-bottom: 25px;max-width:300px;">Получить промпт</a>
-                        </div>
-                    </div>
+  <section id="cases">
+    <div class="container">
+      <h2 class="section-title">Примеры реализованных проектов</h2>
+      <p class="section-sub">Посмотрите, как нейросети решают задачи авторов и предпринимателей на практике.</p>
 
-                    <!-- Карточка 3 -->
-                    <div class="prompt-card" data-modal="modal3">
-                        <div class="card-image">
-                            <img src="img/img (3).webp" alt="Промпт открытка с Павлином" loading="lazy">
-                        </div>
-                        <div class="card-content">
-                            <p class="post-date">25 сентября 2025 г.</p>
-                            <h3>Открытка на День Рождения с Павлином</h3>
-                            <p>Идеальна для случая, когда у кого-то из родственников или друзей день рождения и надо отправить оригинальную или красивую с душой открытку не из интернета. С павлином, красивым золотым узором и тёплыми цветами.</p>
-                            <a id="tg-link" href="https://t.me/PromptsNeuro/35" target="_blank" class="btn btn-primary" style="width: 100%; text-align: center; margin-bottom: 25px;max-width:300px;">Получить промпт</a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <section class="offers-section" id="offers-section">
-            <div class="container">
-                <div class="offer-banner">
-                    <h2>Получите доступ ко всем промптам!</h2>
-                    <p>Получите доступ ко всем имеющимся промптам, вступив в телеграм-канал, в котором вы найдёте всё необходимое в дополнении с результатами запросов</p>
-                    <a href="https://t.me/PromptsNeuro" target="_blank" class="btn btn-primary"><i class="fas fa-paper-plane"></i>Вступить в телеграм-канал</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Преимущества -->
-        <section class="benefits-section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Преимущества</h2>
-                    <p>Какие есть преимущества у коллекции от PROмптов для эффективной работы с нейросетями</p>
-                </div>
-                <div class="benefits-grid">
-                    <div class="benefit-item">
-                        <div class="benefit-icon">🚀</div>
-                        <h3>Экономия времени</h3>
-                        <p>Готовые промпты ускоряют процесс создания контента в 3-5 раз</p>
-                    </div>
-                    <div class="benefit-item">
-                        <div class="benefit-icon">🎯</div>
-                        <h3>Точность результатов</h3>
-                        <p>Промпты протестированы и дают предсказуемо качественные результаты</p>
-                    </div>
-                    <div class="benefit-item">
-                        <div class="benefit-icon">💡</div>
-                        <h3>Креативный подход</h3>
-                        <p>Уникальные промпты, которые раскрывают потенциал нейросетей</p>
-                    </div>
-                    <div class="benefit-item">
-                        <div class="benefit-icon">🔄</div>
-                        <h3>Постоянное обновление</h3>
-                        <p>База промптов регулярно пополняется и адаптируется под новые возможности AI</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- Модальные окна -->
-        <!-- Модальное окно 1 -->
-        <div id="modal1" class="modal">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h3>Неоновый магнит для клиентов</h3>
-                    <button class="close-modal">&times;</button>
-                </div>
-                <div class="modal-body">
-                    <div class="modal-image">
-                        <img src="img/img (1).webp" alt="Промпт киберпанк аниме девушка" loading="lazy">
-                    </div>
-                    <div class="modal-text"><p class="modal-date">25 сентября 2025 г.</p><p>Взрывной баннер в стиле киберпанк-аниме, который говорит о бренде: &laquo;Мы смотрим в будущее&raquo;. Для IT-стартапов, гаджет-бутиков, современных баров.</p> <p><b>Цена: </b>500 руб.</p> <blockquote><b>Контакт для покупки промптов </b>— <a href='http://t.me/GipnotronMarine' target="_blank">@GipnotronMarine</a></blockquote> <blockquote class="prompt-example">#киберпанк #аниме #баннер #реклама #креатив #marketing #бизнес #стартап #cyberpunk #anime  #аигенерация #арт  #вдохновение  #дизайн  #каналспромптами #креатив  #нейросети #нейродизайн #нейросеть  #иигенерация  #пакпромптов #продажапромптов #промпт #промпты #рисование #творчество #ai #aiart #digitalart #chatgpt #midjourney  #ПРОмптыдлянейронок #PROmptsNeuro</blockquote>
-                    </div>
-                    <a id="tg-link" href="https://t.me/PromptsNeuro/24" target="_blank" class="btn btn-primary" style="width: 100%; text-align: center; margin-bottom: 25px;">Получить промпт</a>
-                </div>
-            </div>
+      <div class="grid-3">
+        <div class="case-card">
+          <div class="case-tag">Видеопродакшн</div>
+          <h3>Буктрейлер «Мотя в янтаре»</h3>
+          <p>Атмосферный тизер для книги писательницы Татьяны Поповой: разработка персонажей, генерация сцен, динамичный монтаж и звуковое оформление.</p>
+          <a href="https://vkvideo.ru/video-233883618_456239022" target="_blank" rel="noopener noreferrer" class="case-link">
+            <span>Смотреть видео-кейс</span>
+            <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+          </a>
         </div>
 
-        <!-- Модальное окно 2 -->
-        <div id="modal2" class="modal">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h3>Мистический шаблон для сторис</h3>
-                    <button class="close-modal">&times;</button>
-                </div>
-                <div class="modal-body">
-                    <div class="modal-image">
-                        <img src="img/img (2).webp" alt="Промпт мистический шаблон для сторис таро" loading="lazy">
-                    </div>
-                    <div class="modal-text"><p class="modal-date">25 сентября 2025 г.</p><p>Мистический стол с книгой и со всеми необходимыми предметами на тему таро и гаданий.</p> <p><b>Цена: </b>500 руб.</p> <blockquote><b>Контакт для покупки промптов </b>— <a href='http://t.me/GipnotronMarine' target="_blank">@GipnotronMarine</a></blockquote> <blockquote class="prompt-example">#сторис #instagram #шаблоны #дизайн #контент #инфлюенсер #блогер #smm #креатив #stories #template #contentcreator #таро #гадания #мистика #мистический #загадочный  #аигенерация #арт  #вдохновение  #дизайн  #каналспромптами #креатив  #нейросети #нейродизайн #нейросеть  #иигенерация  #пакпромптов #продажапромптов #промпт #промпты #рисование #творчество #ai #aiart #digitalart #chatgpt #midjourney  #ПРОмптыдлянейронок #PROmptsNeuro</blockquote>
-                    </div>
-                    <a id="tg-link" href="https://t.me/PromptsNeuro/32" target="_blank" class="btn btn-primary" style="width: 100%; text-align: center; margin-bottom: 25px;">Получить промпт</a>
-                </div>
-            </div>
+        <div class="case-card">
+          <div class="case-tag">Реклама и мокапы</div>
+          <h3>Праздничные баннеры и презентации</h3>
+          <p>Серия рекламных макетов и реалистичных мокапов для презентации товаров, цифровых курсов и акций в соцсетях без привлечения фотографа.</p>
+          <a href="https://t.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="case-link">
+            <span>Смотреть в Telegram</span>
+            <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+          </a>
         </div>
 
-        <!-- Модальное окно 3 -->
-        <div id="modal3" class="modal">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h3>Открытка на День Рождения с Павлином</h3>
-                    <button class="close-modal">&times;</button>
-                </div>
-                <div class="modal-body">
-                    <div class="modal-image">
-                        <img src="img/img (3).webp" alt="Промпт открытка с Павлином" loading="lazy">
-                    </div>
-                    <div class="modal-text"><p class="modal-date">25 сентября 2025 г.</p><p>Идеальна для случая, когда у кого-то из родственников или друзей день рождения и надо отправить оригинальную или красивую с душой открытку не из интернета. С павлином, красивым золотым узором и тёплыми цветами.</p><p>Особенность: в свободном месте можно написать "С днём рождения, {имя} и пожелания..."</p><p><b>Цена: </b>100 руб.</p> <blockquote><b>Контакт для покупки промптов </b>— <a href='http://t.me/GipnotronMarine' target="_blank">@GipnotronMarine</a></blockquote> <blockquote class="prompt-example">#открытка #поздравительная #шаблоны #дизайн #деньрождения #павлин #template #whatsapp #семья #друзья #родственники #праздник  #аигенерация #арт  #вдохновение  #дизайн  #каналспромптами #креатив  #нейросети #нейродизайн #нейросеть  #иигенерация  #пакпромптов #продажапромптов #промпт #промпты #рисование #творчество #ai #aiart #digitalart #chatgpt #midjourney  #ПРОмптыдлянейронок #PROmptsNeuro</blockquote>
-                    </div>
-                    <a id="tg-link" href="https://t.me/PromptsNeuro/35" target="_blank" class="btn btn-primary" style="width: 100%; text-align: center; margin-bottom: 25px;">Получить промпт</a>
-                </div>
-            </div>
+        <div class="case-card">
+          <div class="case-tag">Автоматизация</div>
+          <h3>Пайплайны в ComfyUI под ключ</h3>
+          <p>Настройка связок для быстрой замены фона товаров, апскейла изображений и пакетной генерации визуала в едином фирменном стиле.</p>
+          <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="case-link">
+            <span>Запросить консультацию</span>
+            <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+          </a>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="fullscreen-image" id="fullscreenImage">
-            <span class="close-fullscreen">&times;</span>
-            <img src="" alt="Полноэкранное изображение">
-        </div>
-    </main>
-    <!-- Футер -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-column">
-                    <h3>PROмпты</h3>
-                    <p>Лучшие промпты для нейросетей. Раскрой потенциал искусственного интеллекта.</p>
-                    <div class="social-links">
-                        <a href="https://discordapp.com/users/1039192711170891827/" class="social-link" title="Перейти в Дискорд" aria-label="Перейти в Дискорд" rel="noopener noreferrer" target="_blank"> <span class="vis-hiden">Перейти в Дискорд</span><i class="fa-brands fa-discord"></i></a>
-                        <a href="https://t.me/GipnotronMarine" class="social-link" title="Перейти в Телеграм" aria-label="Перейти в Телеграм" rel="noopener noreferrer" target="_blank"> <span class="vis-hiden">Перейти в Телеграм</span><i class="fas fa-paper-plane"></i></a>
-                        <a href="https://vk.me/promptsneuro" class="social-link" title="Перейти во Вконтакте" aria-label="Перейти во Вконтакте" rel="noopener noreferrer" target="_blank"> <span class="vis-hiden">Перейти во Вконтакте</span><i class="fa-brands fa-vk"></i></a>
-                        <a href="https://pinterest.com/gipnotronmarine" class="social-link" title="Перейти в Пинтерест" aria-label="Перейти в Пинтерест" rel="noopener noreferrer" target="_blank" > <span class="vis-hiden">Перейти в Пинтерест</span><i class="fa-brands fa-pinterest"></i></a>
-                        <a href="mailto:milt400hundr@gmail.com" class="social-link" title="Электронная почта" aria-label="Написать на электронную почту" rel="noopener noreferrer" target="_blank" > <span class="vis-hiden">Написать на электронную почту</span><i class="fa-solid fa-at"></i></a>
-                    </div>
-                </div>
-                <div class="footer-column">
-                    <h3>Навигация</h3>
-                    <ul class="footer-links">
-                        <li><a href="#">Главная</a></li>
-                        <li><a href="about.html">Инфо</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
-                        <li><a href="https://t.me/PromptsNeuro" target="_blank">Вся база промптов</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 PROмпты. Все права защищены.</p>
-            </div>
-        </div>
-    </footer>
+  <section>
+    <div class="container">
+      <div class="cta-box">
+        <h2>Не знаете, с чего начать?</h2>
+        <p>Напишите пару слов о вашей задаче — прикинем сроки, покажем релевантные примеры и предложим оптимальный формат под ваш бюджет.</p>
+        <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn">
+          <i class="ph-bold ph-paper-plane-tilt" aria-hidden="true"></i>
+          <span>Написать в Telegram (@GipnotronMarine)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
 
-    <script>
-            // Мобильное меню 
-            // ✖✕㊂ ☰ ⋯ ∷ ⦙ ⁞ 
-            document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
-                document.querySelector('.nav-menu').classList.toggle('active');
-                if (document.querySelector('.nav-menu').classList.contains('active')) {
-                    document.querySelector('.mobile-menu-btn').innerText = "✕";
-                    document.querySelector('.mobile-menu-btn').fontWeight = 700;
-                }
-                else {
-                    document.querySelector('.mobile-menu-btn').innerText = "☰";
-                    document.querySelector('.mobile-menu-btn').fontWeight = 400;
-                }
-            });
+<footer>
+  <div class="container footer-wrap">
+    <div>© 2026 НейроСтудия. Видеоролики, инфографика и автоматизация ИИ.</div>
+    <div class="social-links" aria-label="Социальные сети и контакты">
+      <a href="https://t.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Telegram-канал">
+        <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
+      </a>
+      <a href="https://vk.ru/promptsneuro" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Группа ВКонтакте">
+        <i class="ph-bold ph-vk-logo" aria-hidden="true"></i>
+      </a>
+      <a href="https://pin.it/1PUCZlsmN" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Pinterest">
+        <i class="ph-bold ph-pinterest-logo" aria-hidden="true"></i>
+      </a>
+      <a href="mailto:milt400hundr@gmail.com" class="social-link" aria-label="Написать на Email">
+        <i class="ph-bold ph-envelope-simple" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
+</footer>
 
-            // Модальные окна
-            const promptCards = document.querySelectorAll('.prompt-card');
-            const modals = document.querySelectorAll('.modal');
-            const closeButtons = document.querySelectorAll('.close-modal');
-            
-            // Функция для закрытия модального окна
-            function closeModal(modal) {
-                modal.classList.remove('active');
-                document.body.style.overflow = '';
-                const fullscreenImage = document.getElementById('fullscreenImage');
-                    if (fullscreenImage.classList.contains('active')) {
-                        fullscreenImage.classList.remove('active');
-                        document.body.style.overflow = 'auto';
-                    }
-            }
-
-            promptCards.forEach(card => {
-                card.addEventListener('click', function() {
-                    const modalId = this.getAttribute('data-modal');
-                    document.getElementById(modalId).classList.add('active');
-                    document.body.style.overflow = 'hidden'; // Запрещаем прокрутку страницы
-                });
-            });
-
-            closeButtons.forEach(button => {
-                button.addEventListener('click', function() {
-                    closeModal(this.closest('.modal'));
-                });
-            });
-
-            // Закрытие модального окна при клике вне его
-            modals.forEach(modal => {
-                modal.addEventListener('click', function(e) {
-                    if (e.target === this) {
-                        closeModal(this.closest('.modal'));
-                    }
-                });
-            });
-
-            // Закрытие модального окна при нажатии Escape
-            document.addEventListener('keydown', function(e) {
-                if (e.key === 'Escape') {
-                    modals.forEach(modal => {
-                        if (modal.classList.contains('active')) {
-                            closeModal(modal);
-                        }
-                    });
-                }
-            });
-
-            const modalImages = document.querySelectorAll('.modal-image img');
-            const fullscreenImage = document.getElementById('fullscreenImage');
-            const fullscreenImageImg = fullscreenImage.querySelector('img');
-            const closeFullscreen = document.querySelector('.close-fullscreen');
-            const modalImageContainers = document.querySelectorAll('.modal-image');
-
-            modalImageContainers.forEach(container => {
-              container.addEventListener('click', function() {
-                const img = this.querySelector('img');
-                fullscreenImageImg.src = img.src;
-                fullscreenImage.classList.add('active');
-                document.body.style.overflow = 'hidden';
-              });
-            });
-
-            // modalImages.forEach(image => {
-            //     image.addEventListener('click', function() {
-            //         fullscreenImageImg.src = this.src;
-            //         fullscreenImage.classList.add('active');
-            //         document.body.style.overflow = 'hidden';
-            //     });
-            // });
-
-            closeFullscreen.addEventListener('click', function() {
-                fullscreenImage.classList.remove('active');
-                document.body.style.overflow = 'auto';
-            });
-
-            // Закрытие полноэкранного изображения при клике вне его
-            fullscreenImage.addEventListener('click', function(e) {
-                if (e.target === this) {
-                    this.classList.remove('active');
-                    document.body.style.overflow = 'auto';
-                }
-            });
-    </script>
 </body>
 </html>

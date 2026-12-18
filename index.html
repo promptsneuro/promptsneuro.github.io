@@ -1,88 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>НейроСтудия — Буктрейлеры, бизнес-видео, инфографика и автоматизация ComfyUI</title>
-  <meta name="description" content="Создаем продающие ИИ-видеоролики, буктрейлеры, рекламные баннеры и инфографику для Wildberries и Ozon без съемок и дизайнеров. Настройка и автоматизация пайплайнов в ComfyUI под ключ.">
-  <meta name="keywords" content="буктрейлер на заказ, бизнес трейлер ИИ, инфографика для маркетплейсов, рекламные баннеры нейросеть, настройка ComfyUI, автоматизация генерации">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://promptsneuro.github.io/">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      НейроСтудия — Буктрейлеры, бизнес-видео, инфографика и автоматизация
+      ComfyUI, n8n
+    </title>
+    <meta
+      name="description"
+      content="Создаем продающие ИИ-видеоролики, буктрейлеры, рекламные баннеры и инфографику для Wildberries и Ozon без съемок и дизайнеров. Настройка и автоматизация пайплайнов в ComfyUI, n8n под ключ."
+    />
+    <meta
+      name="keywords"
+      content="буктрейлер на заказ, бизнес трейлер ИИ, инфографика для маркетплейсов, рекламные баннеры нейросеть, настройка ComfyUI, n8n, автоматизация генерации"
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://promptsneuro.github.io/" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
 
-  <!-- Open Graph / Соцсети (Telegram, ВК, Pinterest) -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="НейроСтудия">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:url" content="https://promptsneuro.github.io/">
-  <meta property="og:title" content="НейроСтудия — Видеоролики, инфографика и автоматизация ComfyUI">
-  <meta property="og:description" content="Продающие буктрейлеры, бизнес-ролики и карточки товаров за 24–48 часов без фотосессий. Настройка ComfyUI под ключ.">
-  <meta property="og:image" content="https://promptsneuro.github.io/banner.webp">
+    <!-- Open Graph / Соцсети (Telegram, ВК, Pinterest) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="НейроСтудия" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:url" content="https://promptsneuro.github.io/" />
+    <meta
+      property="og:title"
+      content="НейроСтудия — Видеоролики, инфографика и автоматизация ComfyUI, n8n"
+    />
+    <meta
+      property="og:description"
+      content="Продающие буктрейлеры, бизнес-ролики и карточки товаров за сутки без фотосессий. Настройка ComfyUI, n8n под ключ."
+    />
+    <meta
+      property="og:image"
+      content="https://promptsneuro.github.io/banner.webp"
+    />
 
-  <!-- Twitter / X Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="НейроСтудия — Видеоролики, инфографика и автоматизация ComfyUI">
-  <meta name="twitter:description" content="Продающие буктрейлеры, бизнес-ролики и карточки товаров за 24–48 часов без фотосессий. Настройка ComfyUI под ключ.">
-  <meta name="twitter:image" content="https://promptsneuro.github.io/banner.webp">
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="НейроСтудия — Видеоролики, инфографика и автоматизация ComfyUI, n8n"
+    />
+    <meta
+      name="twitter:description"
+      content="Продающие буктрейлеры, бизнес-ролики и карточки товаров за сутки без фотосессий. Настройка ComfyUI, n8n под ключ."
+    />
+    <meta
+      name="twitter:image"
+      content="https://promptsneuro.github.io/banner.webp"
+    />
 
-  <!-- Микроразметка Schema.org для поисковиков -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "НейроСтудия",
-    "url": "https://promptsneuro.github.io/",
-    "logo": "https://promptsneuro.github.io/banner.webp",
-    "image": "https://promptsneuro.github.io/banner.webp",
-    "description": "Создание ИИ-видеороликов, буктрейлеров, рекламной инфографики для маркетплейсов и настройка автоматизации ComfyUI.",
-    "email": "milt400hundr@gmail.com",
-    "sameAs": [
-      "https://t.me/promptsneuro",
-      "https://vk.ru/promptsneuro",
-      "https://pin.it/1PUCZlsmN"
-    ],
-    "priceRange": "2500 - 15000 RUB"
-  }
-  </script>
+    <!-- Микроразметка Schema.org для поисковиков -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "НейроСтудия",
+        "url": "https://promptsneuro.github.io/",
+        "logo": "https://promptsneuro.github.io/banner.webp",
+        "image": "https://promptsneuro.github.io/banner.webp",
+        "description": "Создание ИИ-видеороликов, буктрейлеров, рекламной инфографики для маркетплейсов и настройка автоматизации ComfyUI, n8n.",
+        "email": "milt400hundr@gmail.com",
+        "sameAs": [
+          "https://t.me/promptsneuro",
+          "https://vk.ru/promptsneuro",
+          "https://pin.it/1PUCZlsmN"
+        ],
+        "priceRange": "2500 - 15000 RUB"
+      }
+    </script>
 
-  <!-- Phosphor Icons -->
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header>
-  <div class="container nav-wrap">
-    <a href="index.html" class="logo" aria-label="НейроСтудия — На главную">
-      <img src="banner.webp" alt="Логотип НейроСтудия" width="40" height="40">
-      <div>Нейро<span>Студия</span></div>
-    </a>
-    <nav aria-label="Основная навигация">
-      <ul>
-        <li><a href="index.html" class="active">Услуги</a></li>
-        <li><a href="about.html">О студии</a></li>
-        <li><a href="faq.html">Частые вопросы</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <section class="hero">
-    <div class="container">
-      <div class="badge">Продакшн нового поколения без съемок и студий</div>
-      <h1>Видеоролики, рекламная инфографика и автоматизация ИИ для бизнеса</h1>
-      <p>Создаем цепляющие буктрейлеры, бизнес-ролики и карточки товаров за 24–48 часов. Помогаем командам внедрять и автоматизировать генерацию в ComfyUI.</p>
-      <div>
-        <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn">
-          <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
-          <span>Обсудить задачу в Telegram</span>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-wrap">
+        <a href="index.html" class="logo" aria-label="НейроСтудия — На главную">
+          <img
+            src="banner.webp"
+            alt="Логотип НейроСтудия"
+            width="40"
+            height="40"
+          />
+          <div>Нейро<span>Студия</span></div>
         </a>
-       <a href="https://vk.ru/promptsneuro" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-          <svg
+        <nav aria-label="Основная навигация">
+          <ul>
+            <li><a href="index.html" class="active">Услуги</a></li>
+            <li><a href="about.html">О студии</a></li>
+            <li><a href="faq.html">Частые вопросы</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="badge">Продакшн нового поколения без съемок и студий</div>
+          <h1>
+            Видеоролики, рекламная инфографика и автоматизация ИИ для бизнеса
+          </h1>
+          <p>
+            Создаем цепляющие буктрейлеры, бизнес-ролики и карточки товаров за
+            сутки. Помогаем командам внедрять и автоматизировать генерацию в
+            ComfyUI, n8n.
+          </p>
+          <div>
+            <a
+              href="https://t.me/GipnotronMarine"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn"
+            >
+              <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
+              <span>Обсудить задачу в Telegram</span>
+            </a>
+            <a
+              href="https://vk.ru/promptsneuro"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <svg
                 xmlns="http://w3.org"
                 viewBox="0 0 24 24"
                 fill="#fff"
@@ -92,171 +139,305 @@
                   d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
                 />
               </svg>
-          <span>Открыть ВКонтакте</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section id="services">
-    <div class="container">
-      <h2 class="section-title">Три направления, которые экономят ваш бюджет</h2>
-      <p class="section-sub">Никаких шаблонных картинок из интернета — работаем строго под ваш продукт, книгу или рабочие процессы.</p>
-
-      <div class="grid-3">
-        <article class="card">
-          <div>
-            <h3>Буктрейлеры и бизнес-ролики</h3>
-            <p>Динамичные вертикальные и горизонтальные видео с едиными персонажами, озвучкой и монтажом для продвижения книг, услуг и брендов.</p>
-            <ul>
-              <li>Сценарий и раскадровка под вашу идею</li>
-              <li>Единый стиль героев и сцен без искажений</li>
-              <li>Готовый ролик от 15 до 45 секунд за 2–4 дня</li>
-            </ul>
+              <span>Открыть ВКонтакте</span>
+            </a>
           </div>
-          <div>
-            <div class="price-tag">от 3 500 ₽ <span>/ ролик</span></div>
-            <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn btn-full">Заказать ролик</a><a href="https://vk.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full" style="margin: 10px 0 0;">Заказать в ВК</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <h3>Инфографика и рекламные баннеры</h3>
-            <p>Встраиваем ваш реальный товар в студийные сцены без аренды фотостудии. Делаем продающие карточки для Wildberries, Ozon и таргетированной рекламы.</p>
-            <ul>
-              <li>Фотореалистичная подача вашего товара</li>
-              <li>Продающая инфографика и акценты на выгодах</li>
-              <li>Пакет баннеров или карточек за 24 часа</li>
-            </ul>
-          </div>
-          <div>
-            <div class="price-tag">от 2 500 ₽ <span>/ пакет</span></div>
-            <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn btn-full">Заказать дизайн</a><a href="https://vk.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full" style="margin: 10px 0 0;">Заказать в ВК</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <h3>Настройка и автоматизация ComfyUI</h3>
-            <p>Собираем стабильные рабочие схемы (workflow) в ComfyUI для дизайнеров, селлеров и студий, чтобы вы могли генерировать контент в один клик.</p>
-            <ul>
-              <li>Сборка пайплайнов под ваши задачи (фото, видео, inpaint)</li>
-              <li>Оптимизация под вашу видеокарту или облачный сервер</li>
-              <li>Пакетная обработка и обучение вашей команды</li>
-            </ul>
-          </div>
-          <div>
-            <div class="price-tag">от 5 000 ₽ <span>/ проект</span></div>
-            <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn btn-full">Обсудить настройку</a><a href="https://vk.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full" style="margin: 10px 0 0;">Обсудить в ВК</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="cases">
-    <div class="container">
-      <h2 class="section-title">Примеры реализованных проектов</h2>
-      <p class="section-sub">Посмотрите, как нейросети решают задачи авторов и предпринимателей на практике.</p>
-
-      <div class="grid-3">
-        <div class="case-card">
-          <div class="case-tag">Видеопродакшн</div>
-          <h3>Буктрейлер «Мотя в янтаре»</h3>
-          <p>Атмосферный тизер для книги писательницы Татьяны Поповой: разработка персонажей, генерация сцен, динамичный монтаж и звуковое оформление.</p>
-          <a href="https://vkvideo.ru/video-233883618_456239022" target="_blank" rel="noopener noreferrer" class="case-link">
-            <span>Смотреть видео-кейс</span>
-            <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-          </a>
         </div>
+      </section>
 
-        <div class="case-card">
-          <div class="case-tag">Реклама и мокапы</div>
-          <h3>Праздничные баннеры и презентации</h3>
-          <p>Серия рекламных макетов и реалистичных мокапов для презентации товаров, цифровых курсов и акций в соцсетях без привлечения фотографа.</p>
-          <a href="https://t.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="case-link">
-            <span>Смотреть в Telegram</span>
-            <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-          </a>
-          <a href="https://vk.ru/promptsneuro" target="_blank" rel="noopener noreferrer" class="case-link">
-            <span>Смотреть в Вконтакте</span>
-            <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-          </a>
+      <section id="services">
+        <div class="container">
+          <h2 class="section-title">
+            Три направления, которые экономят ваш бюджет
+          </h2>
+          <p class="section-sub">
+            Никаких шаблонных картинок из интернета — работаем строго под ваш
+            продукт, книгу или рабочие процессы.
+          </p>
+
+          <div class="grid-3">
+            <article class="card">
+              <div>
+                <h3>Буктрейлеры и бизнес-ролики</h3>
+                <p>
+                  Динамичные вертикальные и горизонтальные видео с едиными
+                  персонажами, озвучкой и монтажом для продвижения книг, услуг и
+                  брендов.
+                </p>
+                <ul>
+                  <li>Сценарий и раскадровка под вашу идею</li>
+                  <li>Единый стиль героев и сцен без искажений</li>
+                  <li>Готовый ролик за 2–4 дня</li>
+                </ul>
+              </div>
+              <div>
+                <div class="price-tag">от 2 000 ₽ <span>/ ролик</span></div>
+                <a
+                  href="https://t.me/GipnotronMarine"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-full"
+                  >Заказать ролик</a
+                ><a
+                  href="https://vk.me/promptsneuro"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-full"
+                  style="margin: 10px 0 0"
+                  >Заказать в ВК</a
+                >
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <h3>Инфографика и рекламные баннеры</h3>
+                <p>
+                  Встраиваем ваш реальный товар в студийные сцены без аренды
+                  фотостудии. Делаем продающие карточки для Wildberries, Ozon и
+                  таргетированной рекламы.
+                </p>
+                <ul>
+                  <li>Фотореалистичная подача вашего товара</li>
+                  <li>Продающая инфографика и акценты на выгодах</li>
+                  <li>Пакет баннеров или карточек за сутки</li>
+                </ul>
+              </div>
+              <div>
+                <div class="price-tag">от 1 000 ₽ <span>/ картинка</span></div>
+                <a
+                  href="https://t.me/GipnotronMarine"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-full"
+                  >Заказать дизайн</a
+                ><a
+                  href="https://vk.me/promptsneuro"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-full"
+                  style="margin: 10px 0 0"
+                  >Заказать в ВК</a
+                >
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <h3>Настройка и автоматизация ComfyUI, n8n</h3>
+                <p>
+                  Собираем стабильные рабочие схемы (workflow) в ComfyUI, n8n
+                  для дизайнеров, селлеров и студий, чтобы вы могли генерировать
+                  контент в один клик.
+                </p>
+                <ul>
+                  <li>
+                    Сборка пайплайнов под ваши задачи (фото, видео, inpaint)
+                  </li>
+                  <li>Оптимизация под вашу видеокарту или облачный сервер</li>
+                  <li>Пакетная обработка и обучение вашей команды</li>
+                </ul>
+              </div>
+              <div>
+                <div class="price-tag">от 2 500 ₽ <span>/ проект</span></div>
+                <a
+                  href="https://t.me/GipnotronMarine"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-full"
+                  >Обсудить настройку</a
+                ><a
+                  href="https://vk.me/promptsneuro"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-full"
+                  style="margin: 10px 0 0"
+                  >Обсудить в ВК</a
+                >
+              </div>
+            </article>
+          </div>
         </div>
+      </section>
 
-        <div class="case-card">
-          <div class="case-tag">Автоматизация</div>
-          <h3>Пайплайны в ComfyUI под ключ</h3>
-          <p>Настройка связок для быстрой замены фона товаров, апскейла изображений и пакетной генерации визуала в едином фирменном стиле.</p>
-          <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="case-link">
-            <span>Запросить консультацию</span>
-            <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-          </a>
-          <a href="https://vk.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="case-link">
-            <span>Запросить в ВКонтакте</span>
-            <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-          </a>
+      <section id="cases">
+        <div class="container">
+          <h2 class="section-title">Примеры реализованных проектов</h2>
+          <p class="section-sub">
+            Посмотрите, как нейросети решают задачи авторов и предпринимателей
+            на практике.
+          </p>
+
+          <div class="grid-3">
+            <div class="case-card">
+              <div class="case-tag">Видеопродакшн</div>
+              <h3>Буктрейлер «Мотя в янтаре»</h3>
+              <p>
+                Атмосферный тизер для книги писательницы Татьяны Поповой:
+                разработка персонажей, генерация сцен, динамичный монтаж и
+                звуковое оформление.
+              </p>
+              <a
+                href="https://vkvideo.ru/video-233883618_456239022"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="case-link"
+              >
+                <span>Смотреть видео-кейс</span>
+                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="case-card">
+              <div class="case-tag">Реклама и мокапы</div>
+              <h3>Праздничные баннеры и презентации</h3>
+              <p>
+                Серия рекламных макетов и реалистичных мокапов для презентации
+                товаров, цифровых курсов и акций в соцсетях без привлечения
+                фотографа.
+              </p>
+              <a
+                href="https://t.me/promptsneuro"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="case-link"
+              >
+                <span>Смотреть в Telegram</span>
+                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://vk.ru/promptsneuro"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="case-link"
+              >
+                <span>Смотреть в Вконтакте</span>
+                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="case-card">
+              <div class="case-tag">Автоматизация</div>
+              <h3>Пайплайны в ComfyUI, n8n под ключ</h3>
+              <p>
+                Настройка связок для быстрой замены фона товаров, апскейла
+                изображений и пакетной генерации визуала в едином фирменном
+                стиле.
+              </p>
+              <a
+                href="https://t.me/GipnotronMarine"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="case-link"
+              >
+                <span>Запросить консультацию</span>
+                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://vk.me/promptsneuro"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="case-link"
+              >
+                <span>Запросить в ВКонтакте</span>
+                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <section>
-    <div class="container">
-      <div class="cta-box">
-        <h2>Не знаете, с чего начать?</h2>
-        <p>Напишите пару слов о вашей задаче — прикинем сроки, покажем релевантные примеры и предложим оптимальный формат под ваш бюджет.</p>
-        <a href="https://t.me/GipnotronMarine" target="_blank" rel="noopener noreferrer" class="btn">
-          <i class="ph-bold ph-paper-plane-tilt" aria-hidden="true"></i>
-          <span>Написать в Telegram (@GipnotronMarine)</span>
-        </a>
-        <a href="https://vk.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+      <section>
+        <div class="container">
+          <div class="cta-box">
+            <h2>Не знаете, с чего начать?</h2>
+            <p>
+              Напишите пару слов о вашей задаче — прикинем сроки, покажем
+              релевантные примеры и предложим оптимальный формат под ваш бюджет.
+            </p>
+            <a
+              href="https://t.me/GipnotronMarine"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn"
+            >
+              <i class="ph-bold ph-paper-plane-tilt" aria-hidden="true"></i>
+              <span>Написать в Telegram (@GipnotronMarine)</span>
+            </a>
+            <a
+              href="https://vk.me/promptsneuro"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <svg
+                xmlns="http://w3.org"
+                viewBox="0 0 24 24"
+                fill="#fff"
+                height="16"
+              >
+                <path
+                  d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
+                />
+              </svg>
+              <span>Написать ВКонтакте</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-wrap">
+        <div>
+          © 2026 НейроСтудия. Видеоролики, инфографика и автоматизация ИИ.
+        </div>
+        <div class="social-links" aria-label="Социальные сети и контакты">
+          <a
+            href="https://t.me/promptsneuro"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            aria-label="Telegram-канал"
+          >
+            <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://vk.ru/promptsneuro"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            aria-label="Группа ВКонтакте"
+          >
             <svg
-                xmlns="http://w3.org"
-                viewBox="0 0 24 24"
-                fill="#fff"
-                height="16"
-              >
-                <path
-                  d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
-                />
-              </svg>
-            <span>Написать ВКонтакте</span>
+              xmlns="http://w3.org"
+              viewBox="0 0 24 24"
+              fill="#fff"
+              height="16"
+            >
+              <path
+                d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
+              />
+            </svg>
           </a>
+          <a
+            href="https://pin.it/1PUCZlsmN"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            aria-label="Pinterest"
+          >
+            <i class="ph-bold ph-pinterest-logo" aria-hidden="true"></i>
+          </a>
+          <a
+            href="mailto:milt400hundr@gmail.com"
+            class="social-link"
+            aria-label="Написать на Email"
+          >
+            <i class="ph-bold ph-envelope-simple" aria-hidden="true"></i>
+          </a>
+        </div>
       </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="container footer-wrap">
-    <div>© 2026 НейроСтудия. Видеоролики, инфографика и автоматизация ИИ.</div>
-    <div class="social-links" aria-label="Социальные сети и контакты">
-      <a href="https://t.me/promptsneuro" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Telegram-канал">
-        <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
-      </a>
-      <a href="https://vk.ru/promptsneuro" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Группа ВКонтакте">
-        <svg
-                xmlns="http://w3.org"
-                viewBox="0 0 24 24"
-                fill="#fff"
-                height="16"
-              >
-                <path
-                  d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
-                />
-              </svg>
-      </a>
-      <a href="https://pin.it/1PUCZlsmN" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Pinterest">
-        <i class="ph-bold ph-pinterest-logo" aria-hidden="true"></i>
-      </a>
-      <a href="mailto:milt400hundr@gmail.com" class="social-link" aria-label="Написать на Email">
-        <i class="ph-bold ph-envelope-simple" aria-hidden="true"></i>
-      </a>
-    </div>
-  </div>
-</footer>
-
-</body>
+    </footer>
+  </body>
 </html>

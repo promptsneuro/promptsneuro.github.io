@@ -4,58 +4,58 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
-      НейроСтудия — Буктрейлеры, бизнес-видео, инфографика и автоматизация
-      ComfyUI, n8n
+      НейроСтудия — Буктрейлеры, продающие фото товаров и экономия времени для
+      бизнеса
     </title>
     <meta
       name="description"
-      content="Создаем продающие ИИ-видеоролики, буктрейлеры, рекламные баннеры и инфографику для Wildberries и Ozon без съемок и дизайнеров. Настройка и автоматизация пайплайнов в ComfyUI, n8n под ключ."
-    />
-    <meta
-      name="keywords"
-      content="буктрейлер на заказ, бизнес трейлер ИИ, инфографика для маркетплейсов, рекламные баннеры нейросеть, настройка ComfyUI, n8n, автоматизация генерации"
+      content="Делаем цепляющие видео-тизеры для книг, сочные карточки товаров без фотостудий и настраиваем программы, которые делают рутинную графику за вас."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://promptsneuro.github.io/" />
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="apple-touch-icon.png"
+    />
 
-    <!-- Open Graph / Соцсети (Telegram, ВК, Pinterest) -->
+    <!-- Open Graph / соцсети -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="НейроСтудия" />
     <meta property="og:locale" content="ru_RU" />
     <meta property="og:url" content="https://promptsneuro.github.io/" />
     <meta
       property="og:title"
-      content="НейроСтудия — Видеоролики, инфографика и автоматизация ComfyUI, n8n"
+      content="НейроСтудия — Буктрейлеры, продающие фото товаров и экономия времени"
     />
     <meta
       property="og:description"
-      content="Продающие буктрейлеры, бизнес-ролики и карточки товаров за сутки без фотосессий. Настройка ComfyUI, n8n под ключ."
+      content="Цепляющие видео-тизеры для книг, сочные карточки товаров без фотостудий и умные помощники для рутины."
     />
     <meta
       property="og:image"
       content="https://promptsneuro.github.io/banner.webp"
     />
 
-    <!-- Twitter / X Card -->
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="НейроСтудия — Видеоролики, инфографика и автоматизация ComfyUI, n8n"
+      content="НейроСтудия — Буктрейлеры и продающие фото товаров"
     />
     <meta
       name="twitter:description"
-      content="Продающие буктрейлеры, бизнес-ролики и карточки товаров за сутки без фотосессий. Настройка ComfyUI, n8n под ключ."
+      content="Цепляющие видео-тизеры для книг, сочные карточки товаров без фотостудий и умные помощники для рутины."
     />
     <meta
       name="twitter:image"
       content="https://promptsneuro.github.io/banner.webp"
     />
 
-    <!-- Микроразметка Schema.org для поисковиков -->
+    <!-- Микроразметка Schema.org -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -64,387 +64,704 @@
         "url": "https://promptsneuro.github.io/",
         "logo": "https://promptsneuro.github.io/logo.webp",
         "image": "https://promptsneuro.github.io/banner.webp",
-        "description": "Создание ИИ-видеороликов, буктрейлеров, рекламной инфографики для маркетплейсов и настройка автоматизации ComfyUI, n8n.",
-        "email": "milt400hundr@gmail.com",
+        "description": "Создание видео-тизеров для книг, продающих карточек товаров для маркетплейсов и настройка программ, которые ускоряют создание картинок.",
+        "priceRange": "от 1000 RUB",
         "sameAs": [
           "https://t.me/promptsneuro",
           "https://vk.ru/promptsneuro",
-          "https://pin.it/1PUCZlsmN"
-        ],
-        "priceRange": "2500 - 15000 RUB"
+          "https://ru.pinterest.com/promptsneuro/",
+          "https://github.com/promptsneuro"
+        ]
       }
     </script>
 
-    <!-- Phosphor Icons -->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: "#0f1115",
+              surface: "#181b22",
+              surfaceh: "#20242e",
+              primary: "#f59e0b",
+              primaryh: "#d97706",
+              amberlt: "#fbbf24",
+              muted: "#9ca3af",
+              line: "#2a2f3d",
+              body: "#d1d5db",
+            },
+            maxWidth: { site: "1120px", narrow: "960px" },
+          },
+        },
+      };
+    </script>
+    <script
+      defer
+      src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"
+    ></script>
   </head>
-  <body>
-    <header>
-      <div class="container nav-wrap">
-        <a href="index.html" class="logo" aria-label="НейроСтудия — На главную">
-          <img
-            src="logo.webp"
-            alt="Логотип НейроСтудия"
-            width="40"
-            height="40"
-          />
-          <div>Нейро<span>Студия</span></div>
-        </a>
-        <nav aria-label="Основная навигация">
-          <ul>
-            <li><a href="index.html" class="active">Услуги</a></li>
-            <li><a href="about.html">О студии</a></li>
-            <li><a href="faq.html">Частые вопросы</a></li>
+  <body
+    class="bg-ink text-txt antialiased leading-relaxed flex flex-col min-h-screen"
+  >
+    <header
+      x-data="{ open: false }"
+      class="sticky top-0 z-50 border-b border-line bg-ink/90 backdrop-blur-md"
+    >
+      <div
+        class="max-w-site mx-auto px-5 py-[18px] flex items-center justify-between gap-4"
+      >
+        <a
+          href="index.html"
+          class="text-[1.35rem] font-extrabold tracking-[-0.5px]"
+          aria-label="НейроСтудия — на главную"
+          >Нейро<span class="text-primary">Студия</span></a
+        >
+        <nav class="hidden md:block" aria-label="Основная навигация">
+          <ul class="flex items-center gap-6">
+            <li>
+              <a
+                href="index.html"
+                aria-current="page"
+                class="font-medium text-txt transition-colors"
+                >Услуги</a
+              >
+            </li>
+            <li>
+              <a
+                href="about.html"
+                class="font-medium text-muted hover:text-txt transition-colors"
+                >О студии</a
+              >
+            </li>
+            <li>
+              <a
+                href="faq.html"
+                class="font-medium text-muted hover:text-txt transition-colors"
+                >Частые вопросы</a
+              >
+            </li>
           </ul>
         </nav>
+        <button
+          @click="open = !open"
+          class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-line text-muted hover:text-txt hover:border-primary transition-colors"
+          aria-label="Открыть или закрыть меню"
+          :aria-expanded="open.toString()"
+        >
+          <svg
+            x-show="!open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            class="w-5 h-5"
+          >
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+          </svg>
+          <svg
+            x-show="open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            class="w-5 h-5"
+          >
+            <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+          </svg>
+        </button>
       </div>
+      <nav
+        x-show="open"
+        x-transition.origin.top
+        class="md:hidden border-t border-line"
+        aria-label="Мобильная навигация"
+      >
+        <ul class="max-w-site mx-auto px-5 py-3 flex flex-col gap-3">
+          <li><a href="index.html" class="text-txt font-medium">Услуги</a></li>
+          <li>
+            <a href="about.html" class="text-muted hover:text-txt"
+              >О студии</a
+            >
+          </li>
+          <li>
+            <a href="faq.html" class="text-muted hover:text-txt"
+              >Частые вопросы</a
+            >
+          </li>
+        </ul>
+      </nav>
     </header>
 
-    <main>
-      <section class="hero">
-        <div class="container">
-          <div class="badge">Продакшн нового поколения без съемок и студий</div>
-          <h1>
-            Видеоролики, рекламная инфографика и автоматизация ИИ для бизнеса
+    <main class="flex-1">
+      <!-- Hero -->
+      <section class="pt-[76px] pb-14 text-center">
+        <div class="max-w-site mx-auto px-5">
+          <span
+            class="inline-block bg-primary/15 text-amberlt px-4 py-1.5 rounded-full text-sm font-semibold mb-5"
+          >
+            Без аренды студий, фотографов и долгих ожиданий
+          </span>
+          <h1
+            class="text-[clamp(2rem,4.5vw,3.2rem)] leading-[1.15] font-extrabold max-w-[860px] mx-auto mb-5"
+          >
+            Видео-тизеры для книг, продающие фото товаров и умные помощники для
+            бизнеса
           </h1>
-          <p>
-Создаются цепляющие буктрейлеры, бизнес-ролики и карточки товаров за
-            сутки. Помощь командам внедрять и автоматизировать генерацию в
-            ComfyUI, n8n.
+          <p
+            class="text-lg md:text-[1.15rem] text-muted max-w-[680px] mx-auto mb-8"
+          >
+            Помогаем авторам и предпринимателям получать яркую визуальную
+            упаковку за 1–3 дня, а командам — избавиться от рутины при создании
+            картинок.
           </p>
-          <div>
+          <div class="flex justify-center gap-3 flex-wrap">
             <a
               href="https://t.me/GipnotronMarine"
               target="_blank"
-              rel="noopener noreferrer"
-              class="btn"
+              rel="noopener"
+              class="inline-flex items-center justify-center gap-2 bg-primary text-ink px-6 py-3.5 rounded-[10px] font-bold transition hover:bg-primaryh hover:-translate-y-0.5"
             >
-              <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
-              <span>Обсудить задачу в Telegram</span>
-            </a>
-            <a
-              href="https://vk.ru/promptsneuro"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-outline"
-            >
-              <svg
-                xmlns="http://w3.org"
-                viewBox="0 0 24 24"
-                fill="#fff"
-                height="16"
-              >
-                <path
-                  d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
-                />
-              </svg>
-              <span>Открыть ВКонтакте</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section id="services">
-        <div class="container">
-          <h2 class="section-title">
-            Три направления, которые экономят ваш бюджет
-          </h2>
-          <p class="section-sub">
-            Никаких шаблонных картинок из интернета — работа строго под ваш
-            продукт, книгу или рабочие процессы.
-          </p>
-
-          <div class="grid-3">
-            <article class="card">
-              <div>
-                <h3>Буктрейлеры и бизнес-ролики</h3>
-                <p>
-                  Динамичные вертикальные и горизонтальные видео с едиными
-                  персонажами, озвучкой и монтажом для продвижения книг, услуг и
-                  брендов.
-                </p>
-                <ul>
-                  <li>Сценарий и раскадровка под вашу идею</li>
-                  <li>Единый стиль героев и сцен без искажений</li>
-                  <li>Готовый ролик за 2–4 дня</li>
-                </ul>
-              </div>
-              <div>
-                <div class="price-tag">от 2 000 ₽ <span>/ ролик</span></div>
-                <a
-                  href="https://t.me/GipnotronMarine"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-full"
-                  >Заказать ролик</a
-                ><a
-                  href="https://vk.me/promptsneuro"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-outline btn-full"
-                  style="margin: 10px 0 0"
-                  >Заказать в ВК</a
-                >
-              </div>
-            </article>
-
-            <article class="card">
-              <div>
-                <h3>Инфографика и рекламные баннеры</h3>
-                <p>
-Встраивается ваш реальный товар в студийные сцены без аренды
-                  фотостудии. Делаются продающие карточки для Wildberries, Ozon и
-                  таргетированной рекламы.
-                </p>
-                <ul>
-                  <li>Фотореалистичная подача вашего товара</li>
-                  <li>Продающая инфографика и акценты на выгодах</li>
-                  <li>Пакет баннеров или карточек за сутки</li>
-                </ul>
-              </div>
-              <div>
-                <div class="price-tag">от 1 000 ₽ <span>/ картинка</span></div>
-                <a
-                  href="https://t.me/GipnotronMarine"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-full"
-                  >Заказать дизайн</a
-                ><a
-                  href="https://vk.me/promptsneuro"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-outline btn-full"
-                  style="margin: 10px 0 0"
-                  >Заказать в ВК</a
-                >
-              </div>
-            </article>
-
-            <article class="card">
-              <div>
-                <h3>Настройка и автоматизация ComfyUI, n8n</h3>
-                <p>
-Собираются стабильные рабочие схемы (workflow) в ComfyUI, n8n
-                  для дизайнеров, селлеров и студий, чтобы вы могли генерировать
-                  контент в один клик.
-                </p>
-                <ul>
-                  <li>
-                    Сборка пайплайнов под ваши задачи (фото, видео, inpaint)
-                  </li>
-                  <li>Оптимизация под вашу видеокарту или облачный сервер</li>
-                  <li>Пакетная обработка и обучение вашей команды</li>
-                </ul>
-              </div>
-              <div>
-                <div class="price-tag">от 2 500 ₽ <span>/ проект</span></div>
-                <a
-                  href="https://t.me/GipnotronMarine"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-full"
-                  >Обсудить настройку</a
-                ><a
-                  href="https://vk.me/promptsneuro"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-outline btn-full"
-                  style="margin: 10px 0 0"
-                  >Обсудить в ВК</a
-                >
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="cases">
-        <div class="container">
-          <h2 class="section-title">Примеры реализованных проектов</h2>
-          <p class="section-sub">
-            Посмотрите, как нейросети решают задачи авторов и предпринимателей
-            на практике.
-          </p>
-
-          <div class="grid-3">
-            <div class="case-card">
-              <div class="case-tag">Видеопродакшн</div>
-              <h3>Буктрейлер «Мотя в янтаре»</h3>
-              <p>
-                Атмосферный тизер для книги писательницы Татьяны Поповой:
-                разработка персонажей, генерация сцен, динамичный монтаж и
-                звуковое оформление.
-              </p>
-              <a
-                href="https://vkvideo.ru/video-233883618_456239022"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="case-link"
-              >
-                <span>Смотреть видео-кейс</span>
-                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-              </a>
-            </div>
-
-            <div class="case-card">
-              <div class="case-tag">Реклама и мокапы</div>
-              <h3>Праздничные баннеры и презентации</h3>
-              <p>
-                Серия рекламных макетов и реалистичных мокапов для презентации
-                товаров, цифровых курсов и акций в соцсетях без привлечения
-                фотографа.
-              </p>
-              <a
-                href="https://t.me/promptsneuro"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="case-link"
-              >
-                <span>Смотреть в Telegram</span>
-                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-              </a>
-              <a
-                href="https://vk.ru/promptsneuro"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="case-link"
-              >
-                <span>Смотреть в Вконтакте</span>
-                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-              </a>
-            </div>
-
-            <div class="case-card">
-              <div class="case-tag">Автоматизация</div>
-              <h3>Пайплайны в ComfyUI, n8n под ключ</h3>
-              <p>
-                Настройка связок для быстрой замены фона товаров, апскейла
-                изображений и пакетной генерации визуала в едином фирменном
-                стиле.
-              </p>
-              <a
-                href="https://t.me/GipnotronMarine"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="case-link"
-              >
-                <span>Запросить консультацию</span>
-                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-              </a>
-              <a
-                href="https://vk.me/promptsneuro"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="case-link"
-              >
-                <span>Запросить в ВКонтакте</span>
-                <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div class="container">
-          <div class="cta-box">
-            <h2>Не знаете, с чего начать?</h2>
-            <p>
-              Напишите пару слов о вашей задаче — уяснятся сроки, покажутся
-              релевантные примеры и предложим оптимальный формат под ваш бюджет.
-            </p>
-            <a
-              href="https://t.me/GipnotronMarine"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn"
-            >
-              <i class="ph-bold ph-paper-plane-tilt" aria-hidden="true"></i>
-              <span>Написать в Telegram (@GipnotronMarine)</span>
+              Написать в Telegram
             </a>
             <a
               href="https://vk.me/promptsneuro"
               target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-outline"
+              rel="noopener"
+              class="inline-flex items-center justify-center gap-2 bg-transparent text-txt border border-line px-6 py-3.5 rounded-[10px] font-semibold transition hover:bg-surface hover:border-primary"
             >
-              <svg
-                xmlns="http://w3.org"
-                viewBox="0 0 24 24"
-                fill="#fff"
-                height="16"
-              >
-                <path
-                  d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
-                />
-              </svg>
-              <span>Написать ВКонтакте</span>
+              Открыть ВКонтакте
             </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Услуги -->
+      <section class="py-[60px]">
+        <div class="max-w-site mx-auto px-5">
+          <h2 class="text-[2rem] font-bold mb-3 text-center">
+            Чем мы будем вам полезны
+          </h2>
+          <p
+            class="text-muted text-center max-w-[640px] mx-auto mb-11"
+          >
+            Понятный результат без технических сложностей — вы ставите задачу,
+            мы присылаем готовые файлы.
+          </p>
+
+          <div
+            class="grid gap-6 [grid-template-columns:repeat(auto-fit,minmax(310px,1fr))]"
+          >
+            <!-- Карточка 1: Видео и буктрейлеры -->
+            <article
+              class="bg-surface border border-line rounded-[18px] p-7 flex flex-col justify-between transition hover:border-primary hover:-translate-y-[3px]"
+            >
+              <div>
+                <div
+                  class="w-16 h-16 rounded-[14px] border border-primary/30 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.2),rgba(24,27,34,0.8))] flex items-center justify-center mb-5"
+                >
+                  <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                    <defs>
+                      <linearGradient
+                        id="g-video"
+                        x1="0"
+                        y1="0"
+                        x2="36"
+                        y2="36"
+                        gradientUnits="userSpaceOnUse"
+                      >
+                        <stop offset="0%" stop-color="#fbbf24" />
+                        <stop offset="100%" stop-color="#d97706" />
+                      </linearGradient>
+                    </defs>
+                    <rect
+                      x="4"
+                      y="12"
+                      width="28"
+                      height="19"
+                      rx="4"
+                      fill="#2a2f3d"
+                      stroke="url(#g-video)"
+                      stroke-width="2"
+                    />
+                    <path d="M4 11L30 5L31.5 10L5.5 16L4 11Z" fill="url(#g-video)" />
+                    <polygon points="15,17 15,26 23,21.5" fill="#fbbf24" />
+                  </svg>
+                </div>
+                <h3 class="text-[1.35rem] font-bold mb-3 leading-[1.3]">
+                  Буктрейлеры и рекламные ролики
+                </h3>
+                <p class="text-muted mb-5 text-[0.98rem]">
+                  Оживляем сюжет вашей книги или создаём зрелищный видео-анонс
+                  для бизнеса без съёмочной группы, актёров и аренды декораций.
+                </p>
+                <ul class="list-none mb-6 text-body text-[0.95rem]">
+                  <li
+                    class="relative pl-[22px] mb-2.5 before:content-['✓'] before:absolute before:left-0 before:text-primary before:font-bold"
+                  >
+                    Продумаем сценарий и подберём атмосферу под вашу историю
+                  </li>
+                  <li
+                    class="relative pl-[22px] mb-2.5 before:content-['✓'] before:absolute before:left-0 before:text-primary before:font-bold"
+                  >
+                    Герои и локации выглядят цельно в каждом кадре
+                  </li>
+                  <li
+                    class="relative pl-[22px] before:content-['✓'] before:absolute before:left-0 before:text-primary before:font-bold"
+                  >
+                    Добавим озвучку, музыку и динамичный монтаж за 2–4 дня
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p class="text-[1.35rem] font-extrabold text-white mb-4">
+                  от 2 000 ₽
+                  <span class="text-[0.9rem] font-normal text-muted"
+                    >/ готовый ролик</span
+                  >
+                </p>
+                <div class="flex flex-col gap-2.5">
+                  <a
+                    href="https://t.me/GipnotronMarine"
+                    target="_blank"
+                    rel="noopener"
+                    class="inline-flex items-center justify-center gap-2 bg-primary text-ink px-6 py-3.5 rounded-[10px] font-bold transition hover:bg-primaryh"
+                    >Заказать в Telegram</a
+                  >
+                  <a
+                    href="https://vk.me/promptsneuro"
+                    target="_blank"
+                    rel="noopener"
+                    class="inline-flex items-center justify-center gap-2 bg-transparent text-txt border border-line px-6 py-3.5 rounded-[10px] font-semibold transition hover:bg-surface hover:border-primary"
+                    >Заказать в ВК</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 2: Карточки товаров и баннеры -->
+            <article
+              class="bg-surface border border-line rounded-[18px] p-7 flex flex-col justify-between transition hover:border-primary hover:-translate-y-[3px]"
+            >
+              <div>
+                <div
+                  class="w-16 h-16 rounded-[14px] border border-primary/30 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.2),rgba(24,27,34,0.8))] flex items-center justify-center mb-5"
+                >
+                  <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                    <defs>
+                      <linearGradient
+                        id="g-banner"
+                        x1="0"
+                        y1="0"
+                        x2="36"
+                        y2="36"
+                        gradientUnits="userSpaceOnUse"
+                      >
+                        <stop offset="0%" stop-color="#fbbf24" />
+                        <stop offset="100%" stop-color="#b45309" />
+                      </linearGradient>
+                    </defs>
+                    <rect
+                      x="5"
+                      y="5"
+                      width="26"
+                      height="26"
+                      rx="5"
+                      fill="#232733"
+                      stroke="url(#g-banner)"
+                      stroke-width="2"
+                    />
+                    <rect x="9" y="9" width="18" height="11" rx="2.5" fill="url(#g-banner)" />
+                    <circle cx="14" cy="14" r="2" fill="#0f1115" />
+                    <path d="M10 25H26" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" />
+                    <path d="M10 28.5H20" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <h3 class="text-[1.35rem] font-bold mb-3 leading-[1.3]">
+                  Карточки для WB/Ozon и рекламные баннеры
+                </h3>
+                <p class="text-muted mb-5 text-[0.98rem]">
+                  Превращаем обычное фото вашего товара со смартфона в сочную
+                  студийную картинку, которая цепляет взгляд в ленте и повышает
+                  продажи.
+                </p>
+                <ul class="list-none mb-6 text-body text-[0.95rem]">
+                  <li
+                    class="relative pl-[22px] mb-2.5 before:content-['✓'] before:absolute before:left-0 before:text-primary before:font-bold"
+                  >
+                    Поместим ваш реальный товар в дорогой интерьер или на природу
+                  </li>
+                  <li
+                    class="relative pl-[22px] mb-2.5 before:content-['✓'] before:absolute before:left-0 before:text-primary before:font-bold"
+                  >
+                    Аккуратно подпишем главные плюсы товара прямо на картинке
+                  </li>
+                  <li
+                    class="relative pl-[22px] before:content-['✓'] before:absolute before:left-0 before:text-primary before:font-bold"
+                  >
+                    Оформим обложки для соцсетей, рекламы и акций за 24 часа
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p class="text-[1.35rem] font-extrabold text-white mb-4">
+                  от 1 000 ₽
+                  <span class="text-[0.9rem] font-normal text-muted">/ макет</span>
+                </p>
+                <div class="flex flex-col gap-2.5">
+                  <a
+                    href="https://t.me/GipnotronMarine"
+                    target="_blank"
+                    rel="noopener"
+                    class="inline-flex items-center justify-center gap-2 bg-primary text-ink px-6 py-3.5 rounded-[10px] font-bold transition hover:bg-primaryh"
+                    >Заказать в Telegram</a
+                  >
+                  <a
+                    href="https://vk.me/promptsneuro"
+                    target="_blank"
+                    rel="noopener"
+                    class="inline-flex items-center justify-center gap-2 bg-transparent text-txt border border-line px-6 py-3.5 rounded-[10px] font-semibold transition hover:bg-surface hover:border-primary"
+                    >Заказать в ВК</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 3: Ускорение работы -->
+            <article
+              class="bg-surface border border-line rounded-[18px] p-7 flex flex-col justify-between transition hover:border-primary hover:-translate-y-[3px]"
+            >
+              <div>
+                <div
+                  class="w-16 h-16 rounded-[14px] border border-primary/30 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.2),rgba(24,27,34,0.8))] flex items-center justify-center mb-5"
+                >
+                  <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                    <defs>
+                      <linearGradient
+                        id="g-auto"
+                        x1="0"
+                        y1="0"
+                        x2="36"
+                        y2="36"
+                        gradientUnits="userSpaceOnUse"
+                      >
+                        <stop offset="0%" stop-color="#fbbf24" />
+                        <stop offset="100%" stop-color="#d97706" />
+                      </linearGradient>
+                    </defs>
+                    <circle
+                      cx="18"
+                      cy="18"
+                      r="12"
+                      fill="#232733"
+                      stroke="url(#g-auto)"
+                      stroke-width="2"
+                      stroke-dasharray="4 3"
+                    />
+                    <polygon points="19,8 11,20 17.5,20 16,28 25,16 18.5,16" fill="url(#g-auto)" />
+                  </svg>
+                </div>
+                <h3 class="text-[1.35rem] font-bold mb-3 leading-[1.3]">
+                  Ускорение работы с картинками для команд
+                </h3>
+                <p class="text-muted mb-5 text-[0.98rem]">
+                  Настраиваем на вашем компьютере или сервере удобную систему
+                  (n8n), которая сама меняет фоны, улучшает качество фото и
+                  делает серии картинок в один клик.
+                </p>
+                <ul class="list-none mb-6 text-body text-[0.95rem]">
+                  <li
+                    class="relative pl-[22px] mb-2.5 before:content-['✓'] before:absolute before:left-0 before:text-primary before:font-bold"
+                  >
+                    Соберём понятный инструмент под ваши задачи без лишних кнопок
+                  </li>
+                  <li
+                    class="relative pl-[22px] mb-2.5 before:content-['✓'] before:absolute before:left-0 before:text-primary before:font-bold"
+                  >
+                    Ускорим работу вашего дизайнера в 3–4 раза на рутинных
+                    задачах
+                  </li>
+                  <li
+                    class="relative pl-[22px] before:content-['✓'] before:absolute before:left-0 before:text-primary before:font-bold"
+                  >
+                    Покажем, как всё запускать, и оставим простую инструкцию
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <p class="text-[1.35rem] font-extrabold text-white mb-4">
+                  от 2 500 ₽
+                  <span class="text-[0.9rem] font-normal text-muted"
+                    >/ настройка</span
+                  >
+                </p>
+                <div class="flex flex-col gap-2.5">
+                  <a
+                    href="https://t.me/GipnotronMarine"
+                    target="_blank"
+                    rel="noopener"
+                    class="inline-flex items-center justify-center gap-2 bg-primary text-ink px-6 py-3.5 rounded-[10px] font-bold transition hover:bg-primaryh"
+                    >Обсудить в Telegram</a
+                  >
+                  <a
+                    href="https://vk.me/promptsneuro"
+                    target="_blank"
+                    rel="noopener"
+                    class="inline-flex items-center justify-center gap-2 bg-transparent text-txt border border-line px-6 py-3.5 rounded-[10px] font-semibold transition hover:bg-surface hover:border-primary"
+                    >Обсудить в ВК</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Кейсы -->
+      <section class="py-[60px]">
+        <div class="max-w-site mx-auto px-5">
+          <h2 class="text-[2rem] font-bold mb-3 text-center">
+            Примеры того, что мы уже сделали
+          </h2>
+          <p
+            class="text-muted text-center max-w-[640px] mx-auto mb-11"
+          >
+            Посмотрите живые результаты работы для писателей и
+            предпринимателей.
+          </p>
+
+          <div
+            class="grid gap-6 [grid-template-columns:repeat(auto-fit,minmax(310px,1fr))]"
+          >
+            <article
+              class="bg-surface border border-line rounded-2xl p-[26px] flex flex-col justify-between transition hover:border-primary"
+            >
+              <div>
+                <div class="flex items-center gap-3 mb-3.5">
+                  <div
+                    class="w-10 h-10 rounded-[10px] bg-primary/10 flex items-center justify-center shrink-0"
+                  >
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="M4 5C4 3.89543 4.89543 3 6 3H19V21H6C4.89543 21 4 20.1046 4 19V5Z"
+                        stroke="#fbbf24"
+                        stroke-width="2"
+                      />
+                      <polygon points="10,9 10,15 15,12" fill="#fbbf24" />
+                    </svg>
+                  </div>
+                  <div
+                    class="text-[0.8rem] text-primary font-bold uppercase tracking-wide"
+                  >
+                    Видео для книги
+                  </div>
+                </div>
+                <h3 class="text-[1.2rem] font-bold mb-2.5">
+                  Буктрейлер «Мотя в янтаре»
+                </h3>
+                <p class="text-muted text-[0.95rem] mb-[18px]">
+                  Атмосферный видео-анонс для книги писательницы Татьяны
+                  Поповой: разработали внешность героев, собрали сцены, добавили
+                  музыку и живой монтаж.
+                </p>
+              </div>
+              <div class="flex gap-4 flex-wrap">
+                <a
+                  href="https://vkvideo.ru/video-233883618_456239022"
+                  target="_blank"
+                  rel="noopener"
+                  class="text-amberlt font-semibold text-[0.95rem] hover:underline"
+                  >Смотреть ролик →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="bg-surface border border-line rounded-2xl p-[26px] flex flex-col justify-between transition hover:border-primary"
+            >
+              <div>
+                <div class="flex items-center gap-3 mb-3.5">
+                  <div
+                    class="w-10 h-10 rounded-[10px] bg-primary/10 flex items-center justify-center shrink-0"
+                  >
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                      <rect
+                        x="3"
+                        y="8"
+                        width="18"
+                        height="13"
+                        rx="2"
+                        stroke="#fbbf24"
+                        stroke-width="2"
+                      />
+                      <path d="M12 8V21M3 13H21" stroke="#fbbf24" stroke-width="2" />
+                      <path
+                        d="M12 8C12 8 8 8 8 5.5C8 4.11929 9.11929 3 10.5 3C11.8807 3 12 8 12 8ZM12 8C12 8 16 8 16 5.5C16 4.11929 14.8807 3 13.5 3C12.1193 3 12 8 12 8Z"
+                        stroke="#fbbf24"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </div>
+                  <div
+                    class="text-[0.8rem] text-primary font-bold uppercase tracking-wide"
+                  >
+                    Реклама и упаковка
+                  </div>
+                </div>
+                <h3 class="text-[1.2rem] font-bold mb-2.5">
+                  Праздничные баннеры и презентации
+                </h3>
+                <p class="text-muted text-[0.95rem] mb-[18px]">
+                  Серия ярких рекламных картинок и реалистичных примеров
+                  оформления товаров для соцсетей и акций без вызова фотографа.
+                </p>
+              </div>
+              <div class="flex gap-4 flex-wrap">
+                <a
+                  href="https://t.me/promptsneuro"
+                  target="_blank"
+                  rel="noopener"
+                  class="text-amberlt font-semibold text-[0.95rem] hover:underline"
+                  >Смотреть в Telegram →</a
+                >
+                <a
+                  href="https://vk.ru/promptsneuro"
+                  target="_blank"
+                  rel="noopener"
+                  class="text-amberlt font-semibold text-[0.95rem] hover:underline"
+                  >Смотреть в ВК →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="bg-surface border border-line rounded-2xl p-[26px] flex flex-col justify-between transition hover:border-primary"
+            >
+              <div>
+                <div class="flex items-center gap-3 mb-3.5">
+                  <div
+                    class="w-10 h-10 rounded-[10px] bg-primary/10 flex items-center justify-center shrink-0"
+                  >
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                      <circle cx="6" cy="6" r="3" stroke="#fbbf24" stroke-width="2" />
+                      <circle cx="18" cy="18" r="3" stroke="#fbbf24" stroke-width="2" />
+                      <circle cx="18" cy="6" r="3" stroke="#fbbf24" stroke-width="2" />
+                      <path
+                        d="M8.5 7.5L15.5 16.5M9 6H15"
+                        stroke="#fbbf24"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </div>
+                  <div
+                    class="text-[0.8rem] text-primary font-bold uppercase tracking-wide"
+                  >
+                    Экономия времени
+                  </div>
+                </div>
+                <h3 class="text-[1.2rem] font-bold mb-2.5">
+                  Быстрая замена фона и улучшение фото
+                </h3>
+                <p class="text-muted text-[0.95rem] mb-[18px]">
+                  Готовая настройка программ для студий и селлеров: загружаете
+                  папку с исходниками, а на выходе получаете чистые карточки в
+                  едином стиле.
+                </p>
+              </div>
+              <div class="flex gap-4 flex-wrap">
+                <a
+                  href="https://t.me/GipnotronMarine"
+                  target="_blank"
+                  rel="noopener"
+                  class="text-amberlt font-semibold text-[0.95rem] hover:underline"
+                  >Задать вопрос →</a
+                >
+                <a
+                  href="https://vk.me/promptsneuro"
+                  target="_blank"
+                  rel="noopener"
+                  class="text-amberlt font-semibold text-[0.95rem] hover:underline"
+                  >Написать в ВК →</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="py-[60px]">
+        <div class="max-w-site mx-auto px-5">
+          <div
+            class="bg-gradient-to-br from-[#271e10] to-surface border border-[#453214] rounded-[20px] px-7 py-12 text-center"
+          >
+            <h2 class="text-[1.85rem] font-bold mb-3.5">
+              Не знаете, какой формат подойдёт именно вам?
+            </h2>
+            <p class="text-muted max-w-[580px] mx-auto mb-7">
+              Просто опишите задачу своими словами — подскажем лучшее решение,
+              назовём точную цену и сроки без навязывания лишних услуг.
+            </p>
+            <div class="flex justify-center gap-3 flex-wrap">
+              <a
+                href="https://t.me/GipnotronMarine"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center justify-center gap-2 bg-primary text-ink px-6 py-3.5 rounded-[10px] font-bold transition hover:bg-primaryh hover:-translate-y-0.5"
+              >
+                Написать в Telegram (@GipnotronMarine)
+              </a>
+              <a
+                href="https://vk.me/promptsneuro"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center justify-center gap-2 bg-transparent text-txt border border-line px-6 py-3.5 rounded-[10px] font-semibold transition hover:bg-surface hover:border-primary"
+              >
+                Написать ВКонтакте
+              </a>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
-    <footer>
-      <div class="container footer-wrap">
+    <footer class="border-t border-line py-10 text-muted text-sm">
+      <div
+        class="max-w-site mx-auto px-5 flex flex-wrap justify-between items-center gap-5 max-sm:flex-col max-sm:text-center"
+      >
         <div>
-          © 2026 НейроСтудия. Видеоролики, инфографика и автоматизация ИИ.
+          © <span x-data x-text="new Date().getFullYear()">2026</span>
+          НейроСтудия. Видео-тизеры, продающие фото товаров и умные помощники.
         </div>
-        <div class="social-links" aria-label="Социальные сети и контакты">
+        <div class="flex gap-4 flex-wrap">
           <a
             href="https://t.me/promptsneuro"
             target="_blank"
-            rel="noopener noreferrer"
-            class="social-link"
-            aria-label="Telegram-канал"
+            rel="noopener"
+            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
+            >Telegram</a
           >
-            <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
-          </a>
           <a
             href="https://vk.ru/promptsneuro"
             target="_blank"
-            rel="noopener noreferrer"
-            class="social-link"
-            aria-label="Группа ВКонтакте"
+            rel="noopener"
+            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
+            >ВКонтакте</a
           >
-            <svg
-              xmlns="http://w3.org"
-              viewBox="0 0 24 24"
-              fill="#fff"
-              height="16"
-            >
-              <path
-                d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
-              />
-            </svg>
-          </a>
           <a
-            href="https://pin.it/1PUCZlsmN"
+            href="https://ru.pinterest.com/promptsneuro/"
             target="_blank"
-            rel="noopener noreferrer"
-            class="social-link"
-            aria-label="Pinterest"
+            rel="noopener"
+            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
+            >Pinterest</a
           >
-            <i class="ph-bold ph-pinterest-logo" aria-hidden="true"></i>
-          </a>
-          <a
-            href="mailto:milt400hundr@gmail.com"
-            class="social-link"
-            aria-label="Написать на Email"
-          >
-            <i class="ph-bold ph-envelope-simple" aria-hidden="true"></i>
-          </a>
           <a
             href="https://github.com/promptsneuro"
             target="_blank"
-            rel="noopener noreferrer"
-            class="social-link"
-            aria-label="Github"
+            rel="noopener"
+            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
+            >GitHub</a
           >
-            <i class="ph-bold ph-github-logo" aria-hidden="true"></i>
-          </a>
         </div>
       </div>
     </footer>

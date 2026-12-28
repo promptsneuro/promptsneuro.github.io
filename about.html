@@ -4,21 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
-      О студии — НейроСтудия | Как создаются ИИ-видео, инфографика и
-настраиваются ComfyUI, n8n
+      О студии — НейроСтудия | Видео для книг, фото товаров и помощь бизнесу
     </title>
     <meta
       name="description"
-      content="Узнайте, как НейроСтудия помогает бизнесу, селлерам маркетплейсов и авторам книг экономить на фотосессиях и видеопродакшне с помощью современных нейросетей и ComfyUI, n8n."
+      content="Рассказываем простым языком, как НейроСтудия помогает писателям, продавцам на Wildberries и Ozon и предпринимателям экономить недели времени и бюджет на съёмках."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://promptsneuro.github.io/about.html" />
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="apple-touch-icon.png"
+    />
 
-    <!-- Open Graph / Соцсети -->
+    <!-- Open Graph / соцсети -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="НейроСтудия" />
     <meta property="og:locale" content="ru_RU" />
@@ -26,211 +29,321 @@
       property="og:url"
       content="https://promptsneuro.github.io/about.html"
     />
-    <meta property="og:title" content="О студии — НейроСтудия" />
+    <meta
+      property="og:title"
+      content="О студии — НейроСтудия | Видео для книг, фото товаров и помощь бизнесу"
+    />
     <meta
       property="og:description"
-      content="Заменяем дорогую съемку и долгий монтаж на точный ИИ-продакшн. Узнайте, как строится работа над проектами."
+      content="Как НейроСтудия помогает писателям, селлерам WB/Ozon и малому бизнесу: простые условия, быстрые сроки, живые результаты."
     />
     <meta
       property="og:image"
       content="https://promptsneuro.github.io/banner.webp"
     />
 
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="О студии — НейроСтудия" />
+    <meta
+      name="twitter:title"
+      content="О студии — НейроСтудия"
+    />
     <meta
       name="twitter:description"
-      content="Заменяем дорогую съемку и долгий монтаж на точный ИИ-продакшн."
+      content="Как НейроСтудия помогает писателям, селлерам WB/Ozon и малому бизнесу: простые условия, быстрые сроки, живые результаты."
     />
     <meta
       name="twitter:image"
       content="https://promptsneuro.github.io/banner.webp"
     />
 
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: "#0f1115",
+              surface: "#181b22",
+              surfaceh: "#20242e",
+              primary: "#f59e0b",
+              primaryh: "#d97706",
+              amberlt: "#fbbf24",
+              muted: "#9ca3af",
+              line: "#2a2f3d",
+              body: "#d1d5db",
+            },
+            maxWidth: { site: "1120px", narrow: "960px" },
+          },
+        },
+      };
+    </script>
+    <script
+      defer
+      src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"
+    ></script>
   </head>
-  <body>
-    <header>
-      <div class="container nav-wrap">
-        <a href="index.html" class="logo" aria-label="НейроСтудия — На главную">
-          <img
-            src="logo.webp"
-            alt="Логотип НейроСтудия"
-            width="40"
-            height="40"
-          />
-          <div>Нейро<span>Студия</span></div>
-        </a>
-        <nav aria-label="Основная навигация">
-          <ul>
-            <li><a href="index.html">Услуги</a></li>
-            <li><a href="about.html" class="active">О студии</a></li>
-            <li><a href="faq.html">Частые вопросы</a></li>
+  <body
+    class="bg-ink text-txt antialiased leading-relaxed flex flex-col min-h-screen"
+  >
+    <header
+      x-data="{ open: false }"
+      class="sticky top-0 z-50 border-b border-line bg-ink/90 backdrop-blur-md"
+    >
+      <div
+        class="max-w-narrow mx-auto px-5 py-[18px] flex items-center justify-between gap-4"
+      >
+        <a
+          href="index.html"
+          class="text-[1.35rem] font-extrabold tracking-[-0.5px]"
+          aria-label="НейроСтудия — на главную"
+          >Нейро<span class="text-primary">Студия</span></a
+        >
+        <nav class="hidden md:block" aria-label="Основная навигация">
+          <ul class="flex items-center gap-6">
+            <li>
+              <a
+                href="index.html"
+                class="font-medium text-muted hover:text-txt transition-colors"
+                >Услуги</a
+              >
+            </li>
+            <li>
+              <a
+                href="about.html"
+                aria-current="page"
+                class="font-medium text-txt transition-colors"
+                >О студии</a
+              >
+            </li>
+            <li>
+              <a
+                href="faq.html"
+                class="font-medium text-muted hover:text-txt transition-colors"
+                >Частые вопросы</a
+              >
+            </li>
           </ul>
         </nav>
+        <button
+          @click="open = !open"
+          class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-line text-muted hover:text-txt hover:border-primary transition-colors"
+          aria-label="Открыть или закрыть меню"
+          :aria-expanded="open.toString()"
+        >
+          <svg
+            x-show="!open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            class="w-5 h-5"
+          >
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+          </svg>
+          <svg
+            x-show="open"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            class="w-5 h-5"
+          >
+            <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+          </svg>
+        </button>
       </div>
+      <nav
+        x-show="open"
+        x-transition.origin.top
+        class="md:hidden border-t border-line"
+        aria-label="Мобильная навигация"
+      >
+        <ul class="max-w-narrow mx-auto px-5 py-3 flex flex-col gap-3">
+          <li><a href="index.html" class="text-muted hover:text-txt">Услуги</a></li>
+          <li>
+            <a href="about.html" class="text-txt font-medium">О студии</a>
+          </li>
+          <li>
+            <a href="faq.html" class="text-muted hover:text-txt"
+              >Частые вопросы</a
+            >
+          </li>
+        </ul>
+      </nav>
     </header>
 
-    <main class="page-main">
-      <div class="container-narrow">
-        <h1 class="page-title">
-Замена дорогой съемки и долгого монтажа на точный ИИ-продакшн
+    <main class="flex-1 py-[60px]">
+      <div class="max-w-narrow mx-auto px-5">
+        <h1
+          class="text-[clamp(1.9rem,4vw,2.75rem)] font-extrabold leading-[1.2] mb-[18px]"
+        >
+          Заменяем дорогую фотостудию и долгий монтаж на быстрый и живой
+          результат
         </h1>
-        <p class="page-lead">
-          Никаких волшебных кнопок и сырых картинок. Решаются
-          конкретные задачи бизнеса, авторов книг и дизайн-команд: делается
-          визуал, который повышает кликабельность, и настраиваются рабочие
-          инструменты в ComfyUI, n8n.
+        <p class="text-lg md:text-[1.15rem] text-muted mb-10">
+          Мы не грузим вас сложными терминами и не присылаем «сырые» картинки из
+          интернета. Вы просто показываете товар или рассказываете идею — а
+          через 1–3 дня получаете готовые материалы, которые сразу можно ставить
+          в рекламу.
         </p>
 
-        <h2 class="content-h2">Почему клиенты выбирают работу с нами</h2>
-        <p class="content-p">
-          Обычная предметная фотосессия или съемка рекламного ролика требуют
-          недели подготовки, аренды студии, поиска моделей и десятков тысяч
-          рублей бюджета. При этом нейросети в неумелых руках выдают
-          «пластиковые» лица, искаженные товары и непредсказуемый результат.
+        <h2 class="text-[1.65rem] font-bold mt-11 mb-[18px]">
+          Почему с нами проще и выгоднее
+        </h2>
+        <p class="mb-4 text-body">
+          Обычная съёмка товара или рекламного видео требует недель подготовки:
+          нужно найти фотографа, арендовать студию, привезти реквизит и заплатить
+          десятки тысяч рублей. При этом попытки сделать всё самостоятельно в
+          бесплатных ботах часто заканчиваются смазанными лицами и кривыми
+          упаковками.
         </p>
-        <p class="content-p">
-          В <strong>НейроСтудии</strong> объединяют передовые генеративные
-          модели, ручную доработку, монтаж и глубокую техническую настройку в
-          <strong>ComfyUI, n8n</strong>. Вы получаете коммерческий результат, который
-          не стыдно поставить в рекламу или на обложку бестселлера.
+        <p class="mb-4 text-body">
+          В <strong class="text-white">НейроСтудии</strong> мы объединяем
+          современные нейросети, ручную доработку деталей и аккуратный монтаж. Ваш
+          товар остаётся точным до последней буквы на этикетке, а герои в видео
+          выглядят как в настоящем кино.
         </p>
 
-        <h2 class="content-h2">Как строится работа над вашим проектом</h2>
-        <div class="steps">
-          <div class="step-box">
-            <div class="step-num">1</div>
-            <h3>Разбор задачи</h3>
-            <p>
-              Вы присылаете фото товара, аннотацию книги или ТЗ на настройку
-              ComfyUI, n8n. Согласовываем стиль, сроки и фиксируем стоимость.
+        <h2 class="text-[1.65rem] font-bold mt-11 mb-[18px]">
+          Как проходит работа над вашим заказом
+        </h2>
+        <div
+          class="grid gap-5 my-7 [grid-template-columns:repeat(auto-fit,minmax(260px,1fr))]"
+        >
+          <div class="bg-surface border border-line rounded-2xl p-6">
+            <div
+              class="inline-block w-8 h-8 leading-8 text-center bg-primary text-ink rounded-lg font-extrabold mb-3.5"
+            >
+              1
+            </div>
+            <h3 class="text-[1.15rem] font-bold mb-2">Обсуждаем задачу</h3>
+            <p class="text-[0.95rem] text-muted">
+              Вы присылаете обычное фото товара со смартфона, описание книги или
+              рассказ о вашей задаче. Мы сразу называем точную цену и сроки.
             </p>
           </div>
-          <div class="step-box">
-            <div class="step-num">2</div>
-            <h3>Генерация и сборка</h3>
-            <p>
-Подбирается связка нейросетей, сохраняется точная геометрия вашего
-              товара или внешность героев, делается инфографика и монтаж.
+          <div class="bg-surface border border-line rounded-2xl p-6">
+            <div
+              class="inline-block w-8 h-8 leading-8 text-center bg-primary text-ink rounded-lg font-extrabold mb-3.5"
+            >
+              2
+            </div>
+            <h3 class="text-[1.15rem] font-bold mb-2">Собираем визуал</h3>
+            <p class="text-[0.95rem] text-muted">
+              Подбираем обстановку и свет, встраиваем ваш продукт в сцену,
+              добавляем понятные подписи с выгодами или монтируем видео с
+              музыкой.
             </p>
           </div>
-          <div class="step-box">
-            <div class="step-num">3</div>
-            <h3>Правки и готовые файлы</h3>
-            <p>
-Показывается превью, вносим правки при необходимости и передаем
-              исходники в высоком разрешении (PNG, MP4 или готовый
-              JSON-пайплайн).
+          <div class="bg-surface border border-line rounded-2xl p-6">
+            <div
+              class="inline-block w-8 h-8 leading-8 text-center bg-primary text-ink rounded-lg font-extrabold mb-3.5"
+            >
+              3
+            </div>
+            <h3 class="text-[1.15rem] font-bold mb-2">Доводим до идеала</h3>
+            <p class="text-[0.95rem] text-muted">
+              Присылаем готовый вариант. Если нужно поправить текст, цвет или
+              кадр — бесплатно вносим изменения и отдаём файлы в высоком
+              качестве.
             </p>
           </div>
         </div>
 
-        <h2 class="content-h2">Кому помощь быстрее всего</h2>
-        <p class="content-p">
-          • <strong>Авторам книг и издательствам:</strong> создаются атмосферные
-          буктрейлеры и обложки, которые цепляют читателей в ленте соцсетей и на
-          площадках самиздата.
-        </p>
-        <p class="content-p">
-          •
-          <strong>Селлерам Wildberries, Ozon и малому бизнесу:</strong> обычные фото товара со смартфона превращаются в сочную инфографику и
-          рекламные баннеры с высоким CTR.
-        </p>
-        <p class="content-p">
-          • <strong>Дизайнерам, агентствам и студиям:</strong> проектируются,
-оптимизируются и автоматизируются рабочие схемы в ComfyUI, n8n для потоковой
-          генерации контента.
-        </p>
+        <h2 class="text-[1.65rem] font-bold mt-11 mb-[18px]">
+          Кому мы помогаем каждый день
+        </h2>
+        <div
+          class="grid gap-5 mt-5 [grid-template-columns:repeat(auto-fit,minmax(280px,1fr))]"
+        >
+          <div class="bg-surface border border-line rounded-[14px] p-[22px]">
+            <h3 class="text-[1.1rem] font-bold text-amberlt mb-2">
+              Писателям и авторам
+            </h3>
+            <p class="text-[0.95rem] text-muted">
+              Делаем цепляющие видео-тизеры для книг и рассказов, которые
+              помогают привлекать читателей в соцсетях и на книжных площадках.
+            </p>
+          </div>
+          <div class="bg-surface border border-line rounded-[14px] p-[22px]">
+            <h3 class="text-[1.1rem] font-bold text-amberlt mb-2">
+              Продавцам на WB и Ozon
+            </h3>
+            <p class="text-[0.95rem] text-muted">
+              Оформляем сочные карточки товаров с понятными подписями
+              преимуществ, чтобы покупатели выбирали именно ваш товар в выдаче.
+            </p>
+          </div>
+          <div class="bg-surface border border-line rounded-[14px] p-[22px]">
+            <h3 class="text-[1.1rem] font-bold text-amberlt mb-2">
+              Малому бизнесу и дизайнерам
+            </h3>
+            <p class="text-[0.95rem] text-muted">
+              Рисуем рекламные баннеры для акций и настраиваем программы (n8n),
+              которые ускоряют создание однотипных картинок в разы.
+            </p>
+          </div>
+        </div>
 
-        <a
-          href="https://t.me/GipnotronMarine"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn"
-          style="margin-top: 16px"
-        >
-          <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
-          <span>Связаться и обсудить проект</span>
-        </a>
-        <a
-          href="https://vk.me/promptsneuro"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-outline"
-        >
-          <svg
-                xmlns="http://w3.org"
-                viewBox="0 0 24 24"
-                fill="#fff"
-                height="16"
-              >
-                <path
-                  d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
-                />
-              </svg>
-          <span>Написать ВКонтакте</span>
-        </a>
+        <div class="flex gap-3 flex-wrap mt-6">
+          <a
+            href="https://t.me/GipnotronMarine"
+            target="_blank"
+            rel="noopener"
+            class="inline-flex items-center justify-center gap-2 bg-primary text-ink px-6 py-3.5 rounded-[10px] font-bold transition hover:bg-primaryh hover:-translate-y-0.5"
+          >
+            Написать в Telegram
+          </a>
+          <a
+            href="https://vk.me/promptsneuro"
+            target="_blank"
+            rel="noopener"
+            class="inline-flex items-center justify-center gap-2 bg-transparent text-txt border border-line px-6 py-3.5 rounded-[10px] font-semibold transition hover:bg-surface hover:border-primary"
+          >
+            Написать ВКонтакте
+          </a>
+        </div>
       </div>
     </main>
 
-    <footer>
-      <div class="container footer-wrap">
-        <div>© 2026 НейроСтудия. Все права защищены.</div>
-        <div class="social-links" aria-label="Социальные сети и контакты">
+    <footer class="border-t border-line py-10 text-muted text-sm">
+      <div
+        class="max-w-narrow mx-auto px-5 flex flex-wrap justify-between items-center gap-5 max-sm:flex-col max-sm:text-center"
+      >
+        <div>
+          © <span x-data x-text="new Date().getFullYear()">2026</span>
+          НейроСтудия. Видео-тизеры, продающие фото товаров и умные помощники.
+        </div>
+        <div class="flex gap-4 flex-wrap">
           <a
             href="https://t.me/promptsneuro"
             target="_blank"
-            rel="noopener noreferrer"
-            class="social-link"
-            aria-label="Telegram-канал"
+            rel="noopener"
+            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
+            >Telegram</a
           >
-            <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
-          </a>
           <a
             href="https://vk.ru/promptsneuro"
             target="_blank"
-            rel="noopener noreferrer"
-            class="social-link"
-            aria-label="Группа ВКонтакте"
+            rel="noopener"
+            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
+            >ВКонтакте</a
           >
-            <svg
-                xmlns="http://w3.org"
-                viewBox="0 0 24 24"
-                fill="#fff"
-                height="16"
-              >
-                <path
-                  d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
-                />
-              </svg>
-          </a>
           <a
-            href="https://pin.it/1PUCZlsmN"
+            href="https://ru.pinterest.com/promptsneuro/"
             target="_blank"
-            rel="noopener noreferrer"
-            class="social-link"
-            aria-label="Pinterest"
+            rel="noopener"
+            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
+            >Pinterest</a
           >
-            <i class="ph-bold ph-pinterest-logo" aria-hidden="true"></i>
-          </a>
-          <a
-            href="mailto:milt400hundr@gmail.com"
-            class="social-link"
-            aria-label="Написать на Email"
-          >
-            <i class="ph-bold ph-envelope-simple" aria-hidden="true"></i>
-          </a>
           <a
             href="https://github.com/promptsneuro"
             target="_blank"
-            rel="noopener noreferrer"
-            class="social-link"
-            aria-label="Github"
+            rel="noopener"
+            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
+            >GitHub</a
           >
-            <i class="ph-bold ph-github-logo" aria-hidden="true"></i>
-          </a>
         </div>
       </div>
     </footer>

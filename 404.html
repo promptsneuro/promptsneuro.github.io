@@ -40,6 +40,8 @@
       defer
       src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"
     ></script>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
   </head>
   <body
     class="bg-ink text-txt antialiased leading-relaxed flex flex-col min-h-screen"
@@ -151,6 +153,7 @@
             href="index.html"
             class="inline-flex items-center justify-center gap-2 bg-primary text-ink px-6 py-3.5 rounded-[10px] font-bold transition hover:bg-primaryh hover:-translate-y-0.5"
           >
+            <i class="ph-bold ph-house" aria-hidden="true"></i>
             На главную
           </a>
           <a
@@ -159,6 +162,7 @@
             rel="noopener"
             class="inline-flex items-center justify-center gap-2 bg-transparent text-txt border border-line px-6 py-3.5 rounded-[10px] font-semibold transition hover:bg-surface hover:border-primary"
           >
+            <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
             Написать в Telegram
           </a>
         </div>
@@ -173,35 +177,62 @@
           © <span x-data x-text="new Date().getFullYear()">2026</span>
           НейроСтудия. Видео-тизеры, продающие фото товаров и умные помощники.
         </div>
-        <div class="flex gap-4 flex-wrap">
+        <div
+          class="flex items-center gap-3 flex-wrap"
+          aria-label="Социальные сети и контакты"
+        >
           <a
             href="https://t.me/promptsneuro"
             target="_blank"
-            rel="noopener"
-            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
-            >Telegram</a
+            rel="noopener noreferrer"
+            class="w-10 h-10 rounded-full bg-surface border border-line flex items-center justify-center text-muted text-xl transition hover:border-primary hover:text-white"
+            aria-label="Telegram-канал"
           >
+            <i class="ph-bold ph-telegram-logo" aria-hidden="true"></i>
+          </a>
           <a
             href="https://vk.ru/promptsneuro"
             target="_blank"
-            rel="noopener"
-            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
-            >ВКонтакте</a
+            rel="noopener noreferrer"
+            class="w-10 h-10 rounded-full bg-surface border border-line flex items-center justify-center text-muted transition hover:border-primary hover:text-white"
+            aria-label="Группа ВКонтакте"
           >
+            <svg
+              class="w-5 h-5"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"
+              />
+            </svg>
+          </a>
           <a
             href="https://ru.pinterest.com/promptsneuro/"
             target="_blank"
-            rel="noopener"
-            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
-            >Pinterest</a
+            rel="noopener noreferrer"
+            class="w-10 h-10 rounded-full bg-surface border border-line flex items-center justify-center text-muted text-xl transition hover:border-primary hover:text-white"
+            aria-label="Pinterest"
           >
+            <i class="ph-bold ph-pinterest-logo" aria-hidden="true"></i>
+          </a>
+          <a
+            href="mailto:milt400hundr@gmail.com"
+            class="w-10 h-10 rounded-full bg-surface border border-line flex items-center justify-center text-muted text-xl transition hover:border-primary hover:text-white"
+            aria-label="Написать на Email"
+          >
+            <i class="ph-bold ph-envelope-simple" aria-hidden="true"></i>
+          </a>
           <a
             href="https://github.com/promptsneuro"
             target="_blank"
-            rel="noopener"
-            class="px-3.5 py-2 bg-surface border border-line rounded-lg transition hover:border-primary hover:text-white"
-            >GitHub</a
+            rel="noopener noreferrer"
+            class="w-10 h-10 rounded-full bg-surface border border-line flex items-center justify-center text-muted text-xl transition hover:border-primary hover:text-white"
+            aria-label="GitHub"
           >
+            <i class="ph-bold ph-github-logo" aria-hidden="true"></i>
+          </a>
         </div>
       </div>
     </footer>
